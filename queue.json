@@ -1535,10 +1535,19 @@
       "file": "omc-auto-20261129-cocoa-pipes.mp4",
       "caption": "Which mug fills first: 1, 2 or 3?\nSame speed in every pipe. Rewatch before you answer.\nFirst case is free, plays in your browser with friends. Link in bio.\n#puzzle #mystery #gamenight #boardgame #brainteaser",
       "publishAt": "2026-11-29T03:28:39.269Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-11-29T03:29:37.666Z",
+      "mediaId": "17893660032687167",
+      "permalink": "https://www.instagram.com/reel/DgT3bSzBIGr/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DgT3e9-BMfY"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
