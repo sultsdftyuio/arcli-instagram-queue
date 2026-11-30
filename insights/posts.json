@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T09:53:47.622Z",
+  "fetchedAt": "2026-11-30T11:08:51.065Z",
   "posts": [
     {
       "id": "18171391642467584",
@@ -7,14 +7,14 @@
       "postedAt": "2026-11-21T09:30:07+0000",
       "permalink": "https://www.instagram.com/reel/Df_6UEDDVCn/",
       "caption": "Will it fit under the gate?",
-      "views": 4544,
+      "views": 4546,
       "reach": 2741,
       "likes": 14,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 15,
-      "ig_reels_avg_watch_time": 10179,
+      "ig_reels_avg_watch_time": 10175,
       "reels_skip_rate": 30.8
     },
     {
@@ -23,15 +23,15 @@
       "postedAt": "2026-11-28T12:35:11+0000",
       "permalink": "https://www.instagram.com/reel/DgSREUJyJtI/",
       "caption": "Which candle was lit first: 1, 2 or 3?",
-      "views": 2133,
-      "reach": 1466,
-      "likes": 13,
+      "views": 2144,
+      "reach": 1474,
+      "likes": 14,
       "comments": 1,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 15,
-      "ig_reels_avg_watch_time": 13635,
-      "reels_skip_rate": 26.8
+      "total_interactions": 16,
+      "ig_reels_avg_watch_time": 13604,
+      "reels_skip_rate": 26.9
     },
     {
       "id": "17901449001457768",
@@ -71,15 +71,15 @@
       "postedAt": "2026-11-29T03:29:30+0000",
       "permalink": "https://www.instagram.com/reel/DgT3bSzBIGr/",
       "caption": "Which mug fills first: 1, 2 or 3?",
-      "views": 1880,
-      "reach": 1194,
-      "likes": 7,
+      "views": 1929,
+      "reach": 1232,
+      "likes": 8,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 8,
-      "ig_reels_avg_watch_time": 13044,
-      "reels_skip_rate": 24.9
+      "total_interactions": 9,
+      "ig_reels_avg_watch_time": 12923,
+      "reels_skip_rate": 24.8
     },
     {
       "id": "18110098262258833",
@@ -94,7 +94,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 4,
-      "ig_reels_avg_watch_time": 8235,
+      "ig_reels_avg_watch_time": 8230,
       "reels_skip_rate": 33.2
     },
     {
@@ -135,14 +135,14 @@
       "postedAt": "2026-11-27T09:35:37+0000",
       "permalink": "https://www.instagram.com/reel/DgPXt9rRrY_/",
       "caption": "Which glass is yours: 1, 2 or 3?",
-      "views": 1683,
-      "reach": 1175,
+      "views": 1689,
+      "reach": 1177,
       "likes": 9,
       "comments": 1,
       "shares": 1,
       "saved": 2,
       "total_interactions": 13,
-      "ig_reels_avg_watch_time": 10932,
+      "ig_reels_avg_watch_time": 10922,
       "reels_skip_rate": 33.3
     },
     {
@@ -151,14 +151,14 @@
       "postedAt": "2026-11-27T06:34:46+0000",
       "permalink": "https://www.instagram.com/reel/DgPDCzNpc10/",
       "caption": "Has your toast ever landed butter side up?",
-      "views": 1679,
+      "views": 1680,
       "reach": 1254,
       "likes": 13,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "total_interactions": 14,
-      "ig_reels_avg_watch_time": 10351,
+      "ig_reels_avg_watch_time": 10344,
       "reels_skip_rate": 29.2
     },
     {
@@ -194,6 +194,22 @@
       "reels_skip_rate": 36.4
     },
     {
+      "id": "18122700469952952",
+      "type": "VIDEO",
+      "postedAt": "2026-11-28T14:37:29+0000",
+      "permalink": "https://www.instagram.com/reel/DgSfDsgSt-p/",
+      "caption": "Send this to the friend whose phone never stops.",
+      "views": 1667,
+      "reach": 1177,
+      "likes": 10,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 11,
+      "ig_reels_avg_watch_time": 10167,
+      "reels_skip_rate": 32.5
+    },
+    {
       "id": "18099876860444988",
       "type": "VIDEO",
       "postedAt": "2026-11-25T14:27:58+0000",
@@ -210,36 +226,20 @@
       "reels_skip_rate": 38.5
     },
     {
-      "id": "18122700469952952",
-      "type": "VIDEO",
-      "postedAt": "2026-11-28T14:37:29+0000",
-      "permalink": "https://www.instagram.com/reel/DgSfDsgSt-p/",
-      "caption": "Send this to the friend whose phone never stops.",
-      "views": 1653,
-      "reach": 1164,
-      "likes": 10,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 11,
-      "ig_reels_avg_watch_time": 10145,
-      "reels_skip_rate": 32.6
-    },
-    {
       "id": "18133240399863047",
       "type": "VIDEO",
       "postedAt": "2026-11-21T06:26:09+0000",
       "permalink": "https://www.instagram.com/reel/Df_lRlGDx6-/",
       "caption": "Where will the cork land?",
-      "views": 1649,
-      "reach": 1232,
+      "views": 1652,
+      "reach": 1233,
       "likes": 5,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 7391,
-      "reels_skip_rate": 30.4
+      "ig_reels_avg_watch_time": 7387,
+      "reels_skip_rate": 30.5
     },
     {
       "id": "17914022523657696",
@@ -263,14 +263,14 @@
       "postedAt": "2026-11-19T03:31:00+0000",
       "permalink": "https://www.instagram.com/reel/Df6HopIkc1d/",
       "caption": "What is it? Three close-ups",
-      "views": 1538,
-      "reach": 1093,
+      "views": 1542,
+      "reach": 1095,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 4,
-      "ig_reels_avg_watch_time": 8112,
+      "ig_reels_avg_watch_time": 8101,
       "reels_skip_rate": 30.2
     },
     {
@@ -279,15 +279,15 @@
       "postedAt": "2026-11-18T15:25:54+0000",
       "permalink": "https://www.instagram.com/reel/Df40qo0gGaM/",
       "caption": "Which glass fills first?",
-      "views": 1534,
-      "reach": 1139,
+      "views": 1539,
+      "reach": 1141,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 7508,
-      "reels_skip_rate": 37.8
+      "ig_reels_avg_watch_time": 7503,
+      "reels_skip_rate": 37.9
     },
     {
       "id": "17907355047606162",
@@ -327,14 +327,14 @@
       "postedAt": "2026-11-20T03:32:25+0000",
       "permalink": "https://www.instagram.com/reel/Df8sk0dFJBf/",
       "caption": "Which soufflé rises highest?",
-      "views": 1451,
-      "reach": 1123,
+      "views": 1452,
+      "reach": 1124,
       "likes": 6,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 10834,
+      "ig_reels_avg_watch_time": 10825,
       "reels_skip_rate": 39
     },
     {
@@ -343,15 +343,15 @@
       "postedAt": "2026-11-25T12:29:41+0000",
       "permalink": "https://www.instagram.com/reel/DgKiDuvuWRw/",
       "caption": "Will it ring by 7?",
-      "views": 1442,
-      "reach": 1090,
+      "views": 1444,
+      "reach": 1091,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 6931,
-      "reels_skip_rate": 41.8
+      "ig_reels_avg_watch_time": 6927,
+      "reels_skip_rate": 41.9
     },
     {
       "id": "18112236643929632",
@@ -375,15 +375,15 @@
       "postedAt": "2026-11-22T03:30:38+0000",
       "permalink": "https://www.instagram.com/reel/DgB1-VbE5jf/",
       "caption": "Guess the dish before the timer rings",
-      "views": 1432,
-      "reach": 1107,
+      "views": 1437,
+      "reach": 1108,
       "likes": 9,
       "comments": 0,
       "shares": 1,
       "saved": 0,
       "total_interactions": 10,
-      "ig_reels_avg_watch_time": 6480,
-      "reels_skip_rate": 38.3
+      "ig_reels_avg_watch_time": 6478,
+      "reels_skip_rate": 38.4
     },
     {
       "id": "18118061264600424",
@@ -407,15 +407,15 @@
       "postedAt": "2026-11-20T12:31:50+0000",
       "permalink": "https://www.instagram.com/reel/Df9qVtcCX7I/",
       "caption": "Left or right? The owl moves at 7:00",
-      "views": 1414,
+      "views": 1416,
       "reach": 1018,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 7663,
-      "reels_skip_rate": 40.5
+      "ig_reels_avg_watch_time": 7650,
+      "reels_skip_rate": 40.6
     },
     {
       "id": "17918377824552265",
@@ -455,15 +455,15 @@
       "postedAt": "2026-11-26T10:58:11+0000",
       "permalink": "https://www.instagram.com/reel/DgM8XkuMw-O/",
       "caption": "Which copper pot is the fake one: 1, 2 or 3?",
-      "views": 949,
-      "reach": 771,
+      "views": 953,
+      "reach": 772,
       "likes": 8,
       "comments": 1,
       "shares": 0,
       "saved": 2,
       "total_interactions": 11,
-      "ig_reels_avg_watch_time": 6251,
-      "reels_skip_rate": 43.3
+      "ig_reels_avg_watch_time": 6250,
+      "reels_skip_rate": 43.4
     },
     {
       "id": "18107172110029078",
@@ -471,15 +471,15 @@
       "postedAt": "2026-11-27T14:34:20+0000",
       "permalink": "https://www.instagram.com/reel/DgP55pKtRh_/",
       "caption": "Has a vending machine ever done this to you?",
-      "views": 762,
+      "views": 764,
       "reach": 553,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 9673,
-      "reels_skip_rate": 39.7
+      "ig_reels_avg_watch_time": 9659,
+      "reels_skip_rate": 39.8
     },
     {
       "id": "18122976826963860",
@@ -535,15 +535,15 @@
       "postedAt": "2026-11-25T18:28:33+0000",
       "permalink": "https://www.instagram.com/reel/DgLLIkDvMbp/",
       "caption": "Which icicle falls first?",
-      "views": 535,
-      "reach": 408,
+      "views": 536,
+      "reach": 410,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 6069,
-      "reels_skip_rate": 53.9
+      "ig_reels_avg_watch_time": 6057,
+      "reels_skip_rate": 54
     },
     {
       "id": "17976332679176794",
@@ -567,15 +567,15 @@
       "postedAt": "2026-11-18T20:30:12+0000",
       "permalink": "https://www.instagram.com/reel/Df5XeOECWBv/",
       "caption": "Spot the odd one",
-      "views": 238,
-      "reach": 191,
+      "views": 241,
+      "reach": 192,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 5009,
-      "reels_skip_rate": 60.1
+      "ig_reels_avg_watch_time": 4989,
+      "reels_skip_rate": 60.3
     },
     {
       "id": "17960017302270561",
@@ -583,14 +583,14 @@
       "postedAt": "2026-11-28T09:37:35+0000",
       "permalink": "https://www.instagram.com/reel/DgR8utwKv9w/",
       "caption": "Which door do they open next? Comment the number.",
-      "views": 237,
-      "reach": 193,
+      "views": 240,
+      "reach": 195,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 8612,
+      "ig_reels_avg_watch_time": 8558,
       "reels_skip_rate": 44.6
     },
     {
@@ -599,15 +599,15 @@
       "postedAt": "2026-11-19T12:34:44+0000",
       "permalink": "https://www.instagram.com/reel/Df7F253AnLb/",
       "caption": "What comes next?",
-      "views": 215,
-      "reach": 167,
+      "views": 217,
+      "reach": 168,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 5811,
-      "reels_skip_rate": 56.2
+      "ig_reels_avg_watch_time": 5785,
+      "reels_skip_rate": 56.4
     },
     {
       "id": "18005218194008750",
@@ -631,15 +631,15 @@
       "postedAt": "2026-11-19T06:31:18+0000",
       "permalink": "https://www.instagram.com/reel/Df6cQrMnIEN/",
       "caption": "Remember the order",
-      "views": 192,
-      "reach": 162,
+      "views": 193,
+      "reach": 163,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4672,
-      "reels_skip_rate": 56.8
+      "ig_reels_avg_watch_time": 4647,
+      "reels_skip_rate": 57.1
     },
     {
       "id": "18473949307186395",
@@ -695,15 +695,15 @@
       "postedAt": "2026-11-18T14:31:27+0000",
       "permalink": "https://www.instagram.com/reel/Df4ua3aCito/",
       "caption": "How many keys?",
-      "views": 149,
-      "reach": 127,
+      "views": 153,
+      "reach": 128,
       "likes": 0,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 4187,
-      "reels_skip_rate": 62.6
+      "ig_reels_avg_watch_time": 4173,
+      "reels_skip_rate": 62.9
     },
     {
       "id": "17963351394250290",
@@ -738,6 +738,22 @@
       "reels_skip_rate": 62.6
     },
     {
+      "id": "18106099130457233",
+      "type": "VIDEO",
+      "postedAt": "2026-11-26T12:27:58+0000",
+      "permalink": "https://www.instagram.com/reel/DgNGqYaNjau/",
+      "caption": "Which one are you: SHOOT, SEARCH or ASK? Tag your friends.",
+      "views": 140,
+      "reach": 131,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4301,
+      "reels_skip_rate": 41.1
+    },
+    {
       "id": "18016645691985699",
       "type": "VIDEO",
       "postedAt": "2026-11-16T10:58:08+0000",
@@ -752,22 +768,6 @@
       "total_interactions": 1,
       "ig_reels_avg_watch_time": 5663,
       "reels_skip_rate": 40.5
-    },
-    {
-      "id": "18106099130457233",
-      "type": "VIDEO",
-      "postedAt": "2026-11-26T12:27:58+0000",
-      "permalink": "https://www.instagram.com/reel/DgNGqYaNjau/",
-      "caption": "Which one are you: SHOOT, SEARCH or ASK? Tag your friends.",
-      "views": 135,
-      "reach": 130,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4284,
-      "reels_skip_rate": 40.6
     },
     {
       "id": "18252845929315979",
