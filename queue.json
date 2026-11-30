@@ -1555,10 +1555,19 @@
       "file": "omc-auto-20261130-thermostat-war.mp4",
       "caption": "Who cranked it to 29°C: A, B or C?\nCheck the brass rim at 1.5 s, then rewatch their plates.\nSet in the mountain lodge from Snowed In. First case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #flatmates #gamenight #boardgame",
       "publishAt": "2026-11-30T12:30:47.737Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-11-30T12:32:11.779Z",
+      "mediaId": "18249986692313152",
+      "permalink": "https://www.instagram.com/reel/DgXaSutBs7d/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DgXaYSJPtIK"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
