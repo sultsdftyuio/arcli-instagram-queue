@@ -1615,10 +1615,19 @@
       "file": "omc-auto-20261202-sixth-snooze.mp4",
       "caption": "Whose 6 AM alarm is on snooze #6: A, B or C?\nCheck the strap on the ringing phone, then check their pockets.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #gamenight #boardgame",
       "publishAt": "2026-12-02T19:41:04.666Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-02T19:42:24.000Z",
+      "mediaId": "18120578702028869",
+      "permalink": "https://www.instagram.com/reel/DgdVHnegopn/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DgdVMOzhFPD"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     },
     {
