@@ -1595,10 +1595,19 @@
       "file": "omc-auto-20261202-snowy-boots.mp4",
       "caption": "Who just came in from outside: A, B or C?\nLook closely at the soles before you guess.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #gamenight #boardgame",
       "publishAt": "2026-12-02T18:50:38.475Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-02T19:07:53.672Z",
+      "mediaId": "17969388186232802",
+      "permalink": "https://www.instagram.com/reel/DgdRK93Tkb6/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DgdRQfbM_LN"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
