@@ -1575,10 +1575,19 @@
       "file": "omc-auto-20261202-live-mic.mp4",
       "caption": "Who left their mic on: A, B or C?\nListen for the ticking. Rewatch to see who has it.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #gamenight #boardgame",
       "publishAt": "2026-12-02T12:56:56.535Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-02T12:58:10.658Z",
+      "mediaId": "18139368640680142",
+      "permalink": "https://www.instagram.com/reel/Dgcm3GnOdDC/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/Dgcm70TK6ej"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
