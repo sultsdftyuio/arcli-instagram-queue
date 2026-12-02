@@ -1635,10 +1635,18 @@
       "file": "omc-auto-20261202-split-bill.mp4",
       "caption": "Who ordered the 3 sneaky extras: 1, 2 or 3?\nEveryone swore they only had water or tea — rewatch behind the menu.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #gamenight #boardgame",
       "publishAt": "2026-12-02T19:41:43.291Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-02T19:44:29.827Z",
+      "permalink": "https://www.instagram.com/reel/DgdVW_cSpF0/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DgdVgEhhwtg"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
