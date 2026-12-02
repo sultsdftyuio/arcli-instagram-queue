@@ -1569,6 +1569,17 @@
       "crossNote": {
         "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
+    },
+    {
+      "id": "omc-auto-20261202-live-mic",
+      "file": "omc-auto-20261202-live-mic.mp4",
+      "caption": "Who left their mic on: A, B or C?\nListen for the ticking. Rewatch to see who has it.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #gamenight #boardgame",
+      "publishAt": "2026-12-02T12:56:56.535Z",
+      "status": "approved",
+      "cross": {
+        "threads": "pending",
+        "tiktok": "pending"
+      }
     }
   ]
 }
