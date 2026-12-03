@@ -1657,7 +1657,7 @@
       "status": "posted",
       "cross": {
         "threads": "posted",
-        "tiktok": "pending"
+        "tiktok": "drafted"
       },
       "postedAt": "2026-12-03T05:02:43.958Z",
       "mediaId": "17959943196269328",
@@ -1670,6 +1670,9 @@
       },
       "crossError": {
         "tiktok": "POST /v2/post/publish/inbox/video/init/: spam_risk_too_many_pending_share"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     },
     {
@@ -1677,10 +1680,22 @@
       "file": "omc-auto-20261203-broken-decanter.mp4",
       "caption": "Who broke the vintage decanter: A, B or C?\nThe missing tool is in the wine spill. Rewatch before guessing.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #gamenight #boardgame",
       "publishAt": "2026-12-03T13:37:54.299Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
+        "threads": "posted",
         "tiktok": "pending"
+      },
+      "postedAt": "2026-12-03T13:39:20.683Z",
+      "mediaId": "18055890683817127",
+      "permalink": "https://www.instagram.com/reel/DgfQXWJgDRh/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DgfQfTMM6h-"
+      },
+      "crossTries": {
+        "tiktok": 1
+      },
+      "crossError": {
+        "tiktok": "POST /v2/post/publish/inbox/video/init/: spam_risk_too_many_pending_share"
       }
     }
   ]
