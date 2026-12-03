@@ -1666,7 +1666,7 @@
         "threads": "https://www.threads.com/@onemoreclue1/post/DgeVUT0gX4-"
       },
       "crossTries": {
-        "tiktok": 1
+        "tiktok": 2
       },
       "crossError": {
         "tiktok": "POST /v2/post/publish/inbox/video/init/: spam_risk_too_many_pending_share"
