@@ -1671,6 +1671,17 @@
       "crossError": {
         "tiktok": "POST /v2/post/publish/inbox/video/init/: spam_risk_too_many_pending_share"
       }
+    },
+    {
+      "id": "omc-auto-20261203-broken-decanter",
+      "file": "omc-auto-20261203-broken-decanter.mp4",
+      "caption": "Who broke the vintage decanter: A, B or C?\nThe missing tool is in the wine spill. Rewatch before guessing.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #gamenight #boardgame",
+      "publishAt": "2026-12-03T13:37:54.299Z",
+      "status": "approved",
+      "cross": {
+        "threads": "pending",
+        "tiktok": "pending"
+      }
     }
   ]
 }
