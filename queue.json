@@ -1648,6 +1648,17 @@
       "crossNote": {
         "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
+    },
+    {
+      "id": "omc-auto-20261203-drone-crash",
+      "file": "omc-auto-20261203-drone-crash.mp4",
+      "caption": "Who crashed the drone: A, B or C?\nThe clue is on screen. Rewatch before you answer.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #gamenight #boardgame",
+      "publishAt": "2026-12-03T05:01:00.160Z",
+      "status": "approved",
+      "cross": {
+        "threads": "pending",
+        "tiktok": "pending"
+      }
     }
   ]
 }
