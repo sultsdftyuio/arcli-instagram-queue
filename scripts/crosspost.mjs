@@ -48,9 +48,18 @@ for (const post of queue.posts) {
       const tries = (post.crossTries?.[key] ?? 0) + 1;
       post.crossTries = { ...post.crossTries, [key]: tries };
       post.crossError = { ...post.crossError, [key]: err.message };
-      if (tries >= maxTries) post.cross[key] = "failed";
-      failed = true;
-      console.error(`${post.id}: ${platform.name} attempt ${tries} failed, ${err.message}`);
+      const inboxFull = key === "tiktok" && String(err.message).includes("spam_risk_too_many_pending_share");
+      if (tries >= maxTries) {
+        post.cross[key] = inboxFull ? "skipped" : "failed";
+        if (inboxFull) {
+          post.crossNote = {
+            ...post.crossNote,
+            tiktok: "TikTok inbox full (~5 unposted drafts) — clear pending drafts in TikTok app inbox",
+          };
+        }
+      }
+      if (!inboxFull) failed = true;
+      console.error(`${post.id}: ${platform.name} attempt ${tries} ${inboxFull ? "deferred (TikTok inbox full)" : "failed"}, ${err.message}`);
     }
     saveQueue();
   }

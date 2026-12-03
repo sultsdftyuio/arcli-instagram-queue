@@ -66,6 +66,8 @@ jobs:
           if [ -d media ] || git ls-files --error-unmatch media >/dev/null 2>&1; then git add -A media; fi
           if ! git diff --cached --quiet; then
             git commit -m "Update queue"
-            git pull --rebase
-            git push
+            for i in 1 2 3; do
+              git pull --rebase && git push && break
+              sleep 3
+            done
           fi
