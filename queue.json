@@ -1654,10 +1654,22 @@
       "file": "omc-auto-20261203-drone-crash.mp4",
       "caption": "Who crashed the drone: A, B or C?\nThe clue is on screen. Rewatch before you answer.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #gamenight #boardgame",
       "publishAt": "2026-12-03T05:01:00.160Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
+        "threads": "posted",
         "tiktok": "pending"
+      },
+      "postedAt": "2026-12-03T05:02:43.958Z",
+      "mediaId": "17959943196269328",
+      "permalink": "https://www.instagram.com/reel/DgeVPsosvHH/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DgeVUT0gX4-"
+      },
+      "crossTries": {
+        "tiktok": 1
+      },
+      "crossError": {
+        "tiktok": "POST /v2/post/publish/inbox/video/init/: spam_risk_too_many_pending_share"
       }
     }
   ]
