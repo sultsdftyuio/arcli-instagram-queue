@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T23:56:01.397Z",
+  "fetchedAt": "2026-12-04T02:53:49.036Z",
   "posts": [
     {
       "id": "18171391642467584",
@@ -23,15 +23,15 @@
       "postedAt": "2026-11-28T12:35:11+0000",
       "permalink": "https://www.instagram.com/reel/DgSREUJyJtI/",
       "caption": "Which candle was lit first: 1, 2 or 3?",
-      "views": 2149,
-      "reach": 1478,
+      "views": 2151,
+      "reach": 1480,
       "likes": 14,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 16,
-      "ig_reels_avg_watch_time": 13587,
-      "reels_skip_rate": 27
+      "ig_reels_avg_watch_time": 13571,
+      "reels_skip_rate": 27.1
     },
     {
       "id": "17901449001457768",
@@ -103,15 +103,15 @@
       "postedAt": "2026-11-27T09:35:37+0000",
       "permalink": "https://www.instagram.com/reel/DgPXt9rRrY_/",
       "caption": "Which glass is yours: 1, 2 or 3?",
-      "views": 1708,
-      "reach": 1191,
+      "views": 1710,
+      "reach": 1193,
       "likes": 9,
       "comments": 1,
       "shares": 1,
       "saved": 2,
       "total_interactions": 13,
-      "ig_reels_avg_watch_time": 10845,
-      "reels_skip_rate": 33.4
+      "ig_reels_avg_watch_time": 10843,
+      "reels_skip_rate": 33.5
     },
     {
       "id": "18118078169165247",
@@ -199,15 +199,15 @@
       "postedAt": "2026-11-28T14:37:29+0000",
       "permalink": "https://www.instagram.com/reel/DgSfDsgSt-p/",
       "caption": "Send this to the friend whose phone never stops.",
-      "views": 1669,
-      "reach": 1178,
+      "views": 1671,
+      "reach": 1180,
       "likes": 10,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 11,
-      "ig_reels_avg_watch_time": 10169,
-      "reels_skip_rate": 32.5
+      "ig_reels_avg_watch_time": 10178,
+      "reels_skip_rate": 32.4
     },
     {
       "id": "18099876860444988",
@@ -418,6 +418,22 @@
       "reels_skip_rate": 40.6
     },
     {
+      "id": "17969388186232802",
+      "type": "VIDEO",
+      "postedAt": "2026-12-02T19:07:47+0000",
+      "permalink": "https://www.instagram.com/reel/DgdRK93Tkb6/",
+      "caption": "Who just came in from outside: A, B or C?",
+      "views": 1383,
+      "reach": 1045,
+      "likes": 7,
+      "comments": 1,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 9,
+      "ig_reels_avg_watch_time": 9916,
+      "reels_skip_rate": 40.1
+    },
+    {
       "id": "17918377824552265",
       "type": "VIDEO",
       "postedAt": "2026-11-27T12:41:48+0000",
@@ -450,22 +466,6 @@
       "reels_skip_rate": 35
     },
     {
-      "id": "17969388186232802",
-      "type": "VIDEO",
-      "postedAt": "2026-12-02T19:07:47+0000",
-      "permalink": "https://www.instagram.com/reel/DgdRK93Tkb6/",
-      "caption": "Who just came in from outside: A, B or C?",
-      "views": 1214,
-      "reach": 885,
-      "likes": 6,
-      "comments": 0,
-      "shares": 0,
-      "saved": 1,
-      "total_interactions": 7,
-      "ig_reels_avg_watch_time": 9956,
-      "reels_skip_rate": 39.2
-    },
-    {
       "id": "18115933343145748",
       "type": "VIDEO",
       "postedAt": "2026-11-26T10:58:11+0000",
@@ -496,6 +496,22 @@
       "total_interactions": 1,
       "ig_reels_avg_watch_time": 9659,
       "reels_skip_rate": 39.8
+    },
+    {
+      "id": "17959943196269328",
+      "type": "VIDEO",
+      "postedAt": "2026-12-03T05:02:36+0000",
+      "permalink": "https://www.instagram.com/reel/DgeVPsosvHH/",
+      "caption": "Who crashed the drone: A, B or C?",
+      "views": 697,
+      "reach": 636,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 4818,
+      "reels_skip_rate": 51.3
     },
     {
       "id": "18122976826963860",
@@ -615,15 +631,15 @@
       "postedAt": "2026-12-02T19:44:24+0000",
       "permalink": "https://www.instagram.com/reel/DgdVW_cSpF0/",
       "caption": "Who ordered the 3 sneaky extras: 1, 2 or 3?",
-      "views": 221,
-      "reach": 179,
+      "views": 234,
+      "reach": 191,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 6730,
-      "reels_skip_rate": 62
+      "ig_reels_avg_watch_time": 7004,
+      "reels_skip_rate": 61.4
     },
     {
       "id": "18111343388462940",
@@ -706,22 +722,6 @@
       "reels_skip_rate": 47.9
     },
     {
-      "id": "17915119941480833",
-      "type": "VIDEO",
-      "postedAt": "2026-11-18T14:31:27+0000",
-      "permalink": "https://www.instagram.com/reel/Df4ua3aCito/",
-      "caption": "How many keys?",
-      "views": 153,
-      "reach": 128,
-      "likes": 0,
-      "comments": 1,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 4173,
-      "reels_skip_rate": 62.9
-    },
-    {
       "id": "18249986692313152",
       "type": "VIDEO",
       "postedAt": "2026-11-30T12:32:05+0000",
@@ -736,22 +736,6 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 6577,
       "reels_skip_rate": 42.2
-    },
-    {
-      "id": "18122709244955846",
-      "type": "VIDEO",
-      "postedAt": "2026-11-17T17:09:40+0000",
-      "permalink": "https://www.instagram.com/reel/Df2bu0ZlSbH/",
-      "caption": "Spot the thief 🍉🏖️",
-      "views": 142,
-      "reach": 122,
-      "likes": 3,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 3,
-      "ig_reels_avg_watch_time": 4175,
-      "reels_skip_rate": 62.6
     },
     {
       "id": "18106099130457233",
@@ -775,15 +759,15 @@
       "postedAt": "2026-12-02T12:58:05+0000",
       "permalink": "https://www.instagram.com/reel/Dgcm3GnOdDC/",
       "caption": "Who left their mic on: A, B or C?",
-      "views": 138,
-      "reach": 114,
+      "views": 139,
+      "reach": 115,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 5912,
-      "reels_skip_rate": 53.1
+      "ig_reels_avg_watch_time": 5918,
+      "reels_skip_rate": 52.6
     },
     {
       "id": "18120578702028869",
@@ -791,15 +775,31 @@
       "postedAt": "2026-12-02T19:42:17+0000",
       "permalink": "https://www.instagram.com/reel/DgdVHnegopn/",
       "caption": "Whose 6 AM alarm is on snooze #6: A, B or C?",
-      "views": 131,
-      "reach": 111,
+      "views": 134,
+      "reach": 115,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 5382,
-      "reels_skip_rate": 56.8
+      "ig_reels_avg_watch_time": 5235,
+      "reels_skip_rate": 57.9
+    },
+    {
+      "id": "18055890683817127",
+      "type": "VIDEO",
+      "postedAt": "2026-12-03T13:39:14+0000",
+      "permalink": "https://www.instagram.com/reel/DgfQXWJgDRh/",
+      "caption": "Who broke the vintage decanter: A, B or C?",
+      "views": 124,
+      "reach": 115,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3923,
+      "reels_skip_rate": 54.5
     }
   ]
 }
