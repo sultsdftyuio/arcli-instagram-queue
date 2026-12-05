@@ -1706,10 +1706,19 @@
       "file": "omc-auto-20261205-siphon-race.mp4",
       "caption": "Which glass fills first: 1, 2 or 3?\nFollow the pipes closely. Rewatch before you answer.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #riddle #brainteaser #physics #puzzle",
       "publishAt": "2026-12-05T08:40:11.070Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-05T08:41:36.400Z",
+      "mediaId": "18183265894436685",
+      "permalink": "https://www.instagram.com/reel/Dgj34tqihWi/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/Dgj39F0B9X_"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
