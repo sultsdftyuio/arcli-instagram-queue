@@ -1746,10 +1746,19 @@
       "file": "omc-auto-20261205-friends-lying-text.mp4",
       "caption": "Which friend is worst: 1, 2 or 3?\nCheck the phone vs reality. Rewatch to see who lied most.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #boardgame #gamenight #friends #humor",
       "publishAt": "2026-12-05T17:55:09.635Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-05T17:56:28.403Z",
+      "mediaId": "18000856311020732",
+      "permalink": "https://www.instagram.com/reel/Dgk3YYovaWt/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/Dgk3dOVqMzd"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
