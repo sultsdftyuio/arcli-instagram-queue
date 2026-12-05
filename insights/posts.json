@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T02:53:49.036Z",
+  "fetchedAt": "2026-12-05T10:16:37.455Z",
   "posts": [
     {
       "id": "18171391642467584",
@@ -39,14 +39,14 @@
       "postedAt": "2026-11-26T14:33:32+0000",
       "permalink": "https://www.instagram.com/reel/DgNVBIvgKH7/",
       "caption": "Who used the mic last: Tess, Darla or Gus?",
-      "views": 2027,
+      "views": 2032,
       "reach": 1197,
       "likes": 13,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 14,
-      "ig_reels_avg_watch_time": 11784,
+      "ig_reels_avg_watch_time": 11816,
       "reels_skip_rate": 28.9
     },
     {
@@ -103,15 +103,15 @@
       "postedAt": "2026-11-27T09:35:37+0000",
       "permalink": "https://www.instagram.com/reel/DgPXt9rRrY_/",
       "caption": "Which glass is yours: 1, 2 or 3?",
-      "views": 1710,
-      "reach": 1193,
+      "views": 1720,
+      "reach": 1200,
       "likes": 9,
       "comments": 1,
       "shares": 1,
       "saved": 2,
       "total_interactions": 13,
-      "ig_reels_avg_watch_time": 10843,
-      "reels_skip_rate": 33.5
+      "ig_reels_avg_watch_time": 10871,
+      "reels_skip_rate": 33.4
     },
     {
       "id": "18118078169165247",
@@ -178,6 +178,22 @@
       "reels_skip_rate": 42.7
     },
     {
+      "id": "18122700469952952",
+      "type": "VIDEO",
+      "postedAt": "2026-11-28T14:37:29+0000",
+      "permalink": "https://www.instagram.com/reel/DgSfDsgSt-p/",
+      "caption": "Send this to the friend whose phone never stops.",
+      "views": 1674,
+      "reach": 1180,
+      "likes": 10,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 11,
+      "ig_reels_avg_watch_time": 10178,
+      "reels_skip_rate": 32.5
+    },
+    {
       "id": "17984389125139421",
       "type": "VIDEO",
       "postedAt": "2026-11-26T06:37:47+0000",
@@ -192,22 +208,6 @@
       "total_interactions": 10,
       "ig_reels_avg_watch_time": 8806,
       "reels_skip_rate": 36.4
-    },
-    {
-      "id": "18122700469952952",
-      "type": "VIDEO",
-      "postedAt": "2026-11-28T14:37:29+0000",
-      "permalink": "https://www.instagram.com/reel/DgSfDsgSt-p/",
-      "caption": "Send this to the friend whose phone never stops.",
-      "views": 1671,
-      "reach": 1180,
-      "likes": 10,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 11,
-      "ig_reels_avg_watch_time": 10178,
-      "reels_skip_rate": 32.4
     },
     {
       "id": "18099876860444988",
@@ -272,22 +272,6 @@
       "total_interactions": 4,
       "ig_reels_avg_watch_time": 8101,
       "reels_skip_rate": 30.2
-    },
-    {
-      "id": "17944444593396759",
-      "type": "VIDEO",
-      "postedAt": "2026-11-18T15:25:54+0000",
-      "permalink": "https://www.instagram.com/reel/Df40qo0gGaM/",
-      "caption": "Which glass fills first?",
-      "views": 1539,
-      "reach": 1141,
-      "likes": 2,
-      "comments": 0,
-      "shares": 0,
-      "saved": 1,
-      "total_interactions": 3,
-      "ig_reels_avg_watch_time": 7503,
-      "reels_skip_rate": 37.9
     },
     {
       "id": "17907355047606162",
@@ -423,14 +407,14 @@
       "postedAt": "2026-12-02T19:07:47+0000",
       "permalink": "https://www.instagram.com/reel/DgdRK93Tkb6/",
       "caption": "Who just came in from outside: A, B or C?",
-      "views": 1383,
-      "reach": 1045,
+      "views": 1388,
+      "reach": 1047,
       "likes": 7,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 9,
-      "ig_reels_avg_watch_time": 9916,
+      "ig_reels_avg_watch_time": 9939,
       "reels_skip_rate": 40.1
     },
     {
@@ -448,6 +432,22 @@
       "total_interactions": 3,
       "ig_reels_avg_watch_time": 9562,
       "reels_skip_rate": 33.5
+    },
+    {
+      "id": "18183265894436685",
+      "type": "VIDEO",
+      "postedAt": "2026-12-05T08:41:31+0000",
+      "permalink": "https://www.instagram.com/reel/Dgj34tqihWi/",
+      "caption": "Which glass fills first: 1, 2 or 3?",
+      "views": 1321,
+      "reach": 1076,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 6822,
+      "reels_skip_rate": 42.1
     },
     {
       "id": "18105373829546144",
@@ -503,14 +503,14 @@
       "postedAt": "2026-12-03T05:02:36+0000",
       "permalink": "https://www.instagram.com/reel/DgeVPsosvHH/",
       "caption": "Who crashed the drone: A, B or C?",
-      "views": 697,
-      "reach": 636,
+      "views": 700,
+      "reach": 639,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 4818,
+      "ig_reels_avg_watch_time": 4842,
       "reels_skip_rate": 51.3
     },
     {
@@ -631,15 +631,15 @@
       "postedAt": "2026-12-02T19:44:24+0000",
       "permalink": "https://www.instagram.com/reel/DgdVW_cSpF0/",
       "caption": "Who ordered the 3 sneaky extras: 1, 2 or 3?",
-      "views": 234,
-      "reach": 191,
+      "views": 235,
+      "reach": 192,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 7004,
-      "reels_skip_rate": 61.4
+      "ig_reels_avg_watch_time": 6969,
+      "reels_skip_rate": 61.6
     },
     {
       "id": "18111343388462940",
@@ -702,7 +702,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4410,
+      "ig_reels_avg_watch_time": 4402,
       "reels_skip_rate": 60.1
     },
     {
@@ -766,7 +766,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 5918,
+      "ig_reels_avg_watch_time": 5868,
       "reels_skip_rate": 52.6
     },
     {
@@ -775,15 +775,15 @@
       "postedAt": "2026-12-02T19:42:17+0000",
       "permalink": "https://www.instagram.com/reel/DgdVHnegopn/",
       "caption": "Whose 6 AM alarm is on snooze #6: A, B or C?",
-      "views": 134,
-      "reach": 115,
+      "views": 136,
+      "reach": 116,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 5235,
-      "reels_skip_rate": 57.9
+      "ig_reels_avg_watch_time": 5201,
+      "reels_skip_rate": 58.3
     },
     {
       "id": "18055890683817127",
@@ -791,15 +791,15 @@
       "postedAt": "2026-12-03T13:39:14+0000",
       "permalink": "https://www.instagram.com/reel/DgfQXWJgDRh/",
       "caption": "Who broke the vintage decanter: A, B or C?",
-      "views": 124,
-      "reach": 115,
+      "views": 130,
+      "reach": 119,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3923,
-      "reels_skip_rate": 54.5
+      "ig_reels_avg_watch_time": 3856,
+      "reels_skip_rate": 56
     }
   ]
 }
