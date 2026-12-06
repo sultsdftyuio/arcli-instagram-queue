@@ -1766,10 +1766,19 @@
       "file": "omc-auto-20261206-thermostat-war.mp4",
       "caption": "Who cranked the studio thermostat to 29°C: 1, 2 or 3?\nThe sticky clue on the dial settles it. Rewatch closely.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #boardgame #puzzle #gamenight #whodunit",
       "publishAt": "2026-12-06T05:04:49.226Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-06T05:06:04.333Z",
+      "mediaId": "17912712477328145",
+      "permalink": "https://www.instagram.com/reel/DgmEBKNBLZo/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DgmEFYBPWJV"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
