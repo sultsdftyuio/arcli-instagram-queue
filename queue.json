@@ -1786,10 +1786,19 @@
       "file": "omc-auto-20261206-snowy-boot-chase.mp4",
       "caption": "Which boot tracked slush on the clean floor: 1, 2 or 3?\nLook at the heel tread. Rewatch to settle it.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #boardgame #gamenight #puzzle #snowedin",
       "publishAt": "2026-12-06T08:43:16.210Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-06T08:44:22.272Z",
+      "mediaId": "18139935191495109",
+      "permalink": "https://www.instagram.com/reel/Dgmc_sRRChd/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DgmdERkgCAG"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
