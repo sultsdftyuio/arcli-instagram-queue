@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T10:16:37.455Z",
+  "fetchedAt": "2026-12-06T09:57:15.736Z",
   "posts": [
     {
       "id": "18171391642467584",
@@ -23,14 +23,14 @@
       "postedAt": "2026-11-28T12:35:11+0000",
       "permalink": "https://www.instagram.com/reel/DgSREUJyJtI/",
       "caption": "Which candle was lit first: 1, 2 or 3?",
-      "views": 2151,
-      "reach": 1480,
+      "views": 2156,
+      "reach": 1483,
       "likes": 14,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 16,
-      "ig_reels_avg_watch_time": 13571,
+      "ig_reels_avg_watch_time": 13559,
       "reels_skip_rate": 27.1
     },
     {
@@ -39,14 +39,14 @@
       "postedAt": "2026-11-26T14:33:32+0000",
       "permalink": "https://www.instagram.com/reel/DgNVBIvgKH7/",
       "caption": "Who used the mic last: Tess, Darla or Gus?",
-      "views": 2032,
-      "reach": 1197,
+      "views": 2033,
+      "reach": 1198,
       "likes": 13,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 14,
-      "ig_reels_avg_watch_time": 11816,
+      "ig_reels_avg_watch_time": 11809,
       "reels_skip_rate": 28.9
     },
     {
@@ -103,14 +103,14 @@
       "postedAt": "2026-11-27T09:35:37+0000",
       "permalink": "https://www.instagram.com/reel/DgPXt9rRrY_/",
       "caption": "Which glass is yours: 1, 2 or 3?",
-      "views": 1720,
-      "reach": 1200,
-      "likes": 9,
+      "views": 1724,
+      "reach": 1202,
+      "likes": 10,
       "comments": 1,
       "shares": 1,
       "saved": 2,
-      "total_interactions": 13,
-      "ig_reels_avg_watch_time": 10871,
+      "total_interactions": 14,
+      "ig_reels_avg_watch_time": 10874,
       "reels_skip_rate": 33.4
     },
     {
@@ -222,7 +222,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 11,
-      "ig_reels_avg_watch_time": 8322,
+      "ig_reels_avg_watch_time": 8314,
       "reels_skip_rate": 38.5
     },
     {
@@ -242,6 +242,22 @@
       "reels_skip_rate": 30.5
     },
     {
+      "id": "18102246542103634",
+      "type": "VIDEO",
+      "postedAt": "2026-12-05T15:06:55+0000",
+      "permalink": "https://www.instagram.com/reel/Dgkj_Q2PoEp/",
+      "caption": "Which case tracked the paint: 1, 2 or 3?",
+      "views": 1626,
+      "reach": 1185,
+      "likes": 4,
+      "comments": 2,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 6,
+      "ig_reels_avg_watch_time": 10929,
+      "reels_skip_rate": 30.5
+    },
+    {
       "id": "17914022523657696",
       "type": "VIDEO",
       "postedAt": "2026-11-26T08:02:37+0000",
@@ -254,24 +270,8 @@
       "shares": 0,
       "saved": 1,
       "total_interactions": 21,
-      "ig_reels_avg_watch_time": 9094,
+      "ig_reels_avg_watch_time": 9087,
       "reels_skip_rate": 32.3
-    },
-    {
-      "id": "17899925748413985",
-      "type": "VIDEO",
-      "postedAt": "2026-11-19T03:31:00+0000",
-      "permalink": "https://www.instagram.com/reel/Df6HopIkc1d/",
-      "caption": "What is it? Three close-ups",
-      "views": 1542,
-      "reach": 1095,
-      "likes": 4,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 4,
-      "ig_reels_avg_watch_time": 8101,
-      "reels_skip_rate": 30.2
     },
     {
       "id": "17907355047606162",
@@ -288,6 +288,22 @@
       "total_interactions": 7,
       "ig_reels_avg_watch_time": 10434,
       "reels_skip_rate": 26.5
+    },
+    {
+      "id": "18139935191495109",
+      "type": "VIDEO",
+      "postedAt": "2026-12-06T08:44:17+0000",
+      "permalink": "https://www.instagram.com/reel/Dgmc_sRRChd/",
+      "caption": "Which boot tracked slush on the clean floor: 1, 2 or 3?",
+      "views": 1506,
+      "reach": 752,
+      "likes": 2,
+      "comments": 1,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 10105,
+      "reels_skip_rate": 16.5
     },
     {
       "id": "18039885566892474",
@@ -370,22 +386,6 @@
       "reels_skip_rate": 38.4
     },
     {
-      "id": "18118061264600424",
-      "type": "VIDEO",
-      "postedAt": "2026-11-18T20:07:41+0000",
-      "permalink": "https://www.instagram.com/reel/Df5U58qDgtA/",
-      "caption": "Follow the painting",
-      "views": 1422,
-      "reach": 1059,
-      "likes": 6,
-      "comments": 1,
-      "shares": 1,
-      "saved": 0,
-      "total_interactions": 8,
-      "ig_reels_avg_watch_time": 7085,
-      "reels_skip_rate": 46.7
-    },
-    {
       "id": "18117657032126941",
       "type": "VIDEO",
       "postedAt": "2026-11-20T12:31:50+0000",
@@ -418,6 +418,22 @@
       "reels_skip_rate": 40.1
     },
     {
+      "id": "18183265894436685",
+      "type": "VIDEO",
+      "postedAt": "2026-12-05T08:41:31+0000",
+      "permalink": "https://www.instagram.com/reel/Dgj34tqihWi/",
+      "caption": "Which glass fills first: 1, 2 or 3?",
+      "views": 1357,
+      "reach": 1150,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 6874,
+      "reels_skip_rate": 44.3
+    },
+    {
       "id": "17918377824552265",
       "type": "VIDEO",
       "postedAt": "2026-11-27T12:41:48+0000",
@@ -432,22 +448,6 @@
       "total_interactions": 3,
       "ig_reels_avg_watch_time": 9562,
       "reels_skip_rate": 33.5
-    },
-    {
-      "id": "18183265894436685",
-      "type": "VIDEO",
-      "postedAt": "2026-12-05T08:41:31+0000",
-      "permalink": "https://www.instagram.com/reel/Dgj34tqihWi/",
-      "caption": "Which glass fills first: 1, 2 or 3?",
-      "views": 1321,
-      "reach": 1076,
-      "likes": 2,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 2,
-      "ig_reels_avg_watch_time": 6822,
-      "reels_skip_rate": 42.1
     },
     {
       "id": "18105373829546144",
@@ -526,7 +526,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 6868,
+      "ig_reels_avg_watch_time": 6856,
       "reels_skip_rate": 47.1
     },
     {
@@ -578,22 +578,6 @@
       "reels_skip_rate": 54
     },
     {
-      "id": "17976332679176794",
-      "type": "VIDEO",
-      "postedAt": "2026-11-18T20:47:05+0000",
-      "permalink": "https://www.instagram.com/reel/Df5ZZycHLbJ/",
-      "caption": "Can you pause on the gold?",
-      "views": 303,
-      "reach": 238,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 1,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 5345,
-      "reels_skip_rate": 66.2
-    },
-    {
       "id": "17960017302270561",
       "type": "VIDEO",
       "postedAt": "2026-11-28T09:37:35+0000",
@@ -610,22 +594,6 @@
       "reels_skip_rate": 44.9
     },
     {
-      "id": "18112482286923151",
-      "type": "VIDEO",
-      "postedAt": "2026-11-18T20:30:12+0000",
-      "permalink": "https://www.instagram.com/reel/Df5XeOECWBv/",
-      "caption": "Spot the odd one",
-      "views": 241,
-      "reach": 192,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4989,
-      "reels_skip_rate": 60.3
-    },
-    {
       "id": "18019840664753364",
       "type": "VIDEO",
       "postedAt": "2026-12-02T19:44:24+0000",
@@ -640,6 +608,22 @@
       "total_interactions": 2,
       "ig_reels_avg_watch_time": 6969,
       "reels_skip_rate": 61.6
+    },
+    {
+      "id": "17912712477328145",
+      "type": "VIDEO",
+      "postedAt": "2026-12-06T05:05:54+0000",
+      "permalink": "https://www.instagram.com/reel/DgmEBKNBLZo/",
+      "caption": "Who cranked the studio thermostat to 29°C: 1, 2 or 3?",
+      "views": 218,
+      "reach": 176,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 7480,
+      "reels_skip_rate": 38.5
     },
     {
       "id": "18111343388462940",
@@ -766,7 +750,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 5868,
+      "ig_reels_avg_watch_time": 5866,
       "reels_skip_rate": 52.6
     },
     {
@@ -784,6 +768,22 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 5201,
       "reels_skip_rate": 58.3
+    },
+    {
+      "id": "18000856311020732",
+      "type": "VIDEO",
+      "postedAt": "2026-12-05T17:56:23+0000",
+      "permalink": "https://www.instagram.com/reel/Dgk3YYovaWt/",
+      "caption": "Which friend is worst: 1, 2 or 3?",
+      "views": 133,
+      "reach": 114,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 6285,
+      "reels_skip_rate": 58
     },
     {
       "id": "18055890683817127",
