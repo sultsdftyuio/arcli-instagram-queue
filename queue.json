@@ -1806,10 +1806,19 @@
       "file": "omc-auto-20261206-no-spend-lie.mp4",
       "caption": "Who broke the no-spend pact: 1, 2 or 3?\nCheck the ribbon on the VIP box.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #gamenight #boardgames #coop #puzzle",
       "publishAt": "2026-12-06T13:50:00.291Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-06T13:51:19.826Z",
+      "mediaId": "18131965882892307",
+      "permalink": "https://www.instagram.com/reel/DgnAIGuow_4/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DgnAMlkAT-p"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
