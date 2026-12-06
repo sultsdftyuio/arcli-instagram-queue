@@ -1826,10 +1826,19 @@
       "file": "omc-auto-20261206-kinetic-sphere-race.mp4",
       "caption": "Which sphere drops first: 1, 2 or 3?\nWatch the seesaw turn halfway—rewatch before you lock your pick.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #brainteaser #gamenight #onemoreclue",
       "publishAt": "2026-12-06T18:01:14.373Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-06T18:02:39.116Z",
+      "mediaId": "18022086407956224",
+      "permalink": "https://www.instagram.com/reel/Dgnc4pVOMWg/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/Dgnc915hUin"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
