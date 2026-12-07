@@ -1846,10 +1846,19 @@
       "file": "omc-auto-20261207-chocolate-siphon-race.mp4",
       "caption": "Which glass fills first: 1, 2 or 3?\nWatch the brass pipes closely—one detail flips the race halfway.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #riddle #braingame #gamenight",
       "publishAt": "2026-12-07T05:09:26.983Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-07T05:10:43.918Z",
+      "mediaId": "17906825250607924",
+      "permalink": "https://www.instagram.com/reel/DgopVbaqWqF/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DgopaYUMDne"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
