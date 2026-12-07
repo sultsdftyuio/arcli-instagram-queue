@@ -1866,10 +1866,19 @@
       "file": "omc-auto-20261207-matcha-tour.mp4",
       "caption": "Who drank the last iced matcha: 1, 2 or 3?\nThe peel cut on the glass gives them away if you look closely.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #gamenight #whodunit",
       "publishAt": "2026-12-07T08:46:18.773Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-07T08:47:22.313Z",
+      "mediaId": "17947082829381761",
+      "permalink": "https://www.instagram.com/reel/DgpCIkbBDHH/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DgpCNGczSj6"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
