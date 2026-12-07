@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T09:57:15.736Z",
+  "fetchedAt": "2026-12-07T11:01:50.487Z",
   "posts": [
     {
       "id": "18171391642467584",
@@ -7,14 +7,14 @@
       "postedAt": "2026-11-21T09:30:07+0000",
       "permalink": "https://www.instagram.com/reel/Df_6UEDDVCn/",
       "caption": "Will it fit under the gate?",
-      "views": 4550,
-      "reach": 2745,
+      "views": 4554,
+      "reach": 2753,
       "likes": 14,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 15,
-      "ig_reels_avg_watch_time": 10170,
+      "ig_reels_avg_watch_time": 10175,
       "reels_skip_rate": 30.8
     },
     {
@@ -23,14 +23,14 @@
       "postedAt": "2026-11-28T12:35:11+0000",
       "permalink": "https://www.instagram.com/reel/DgSREUJyJtI/",
       "caption": "Which candle was lit first: 1, 2 or 3?",
-      "views": 2156,
-      "reach": 1483,
-      "likes": 14,
+      "views": 2174,
+      "reach": 1497,
+      "likes": 15,
       "comments": 1,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 16,
-      "ig_reels_avg_watch_time": 13559,
+      "total_interactions": 17,
+      "ig_reels_avg_watch_time": 13565,
       "reels_skip_rate": 27.1
     },
     {
@@ -46,7 +46,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 14,
-      "ig_reels_avg_watch_time": 11809,
+      "ig_reels_avg_watch_time": 11802,
       "reels_skip_rate": 28.9
     },
     {
@@ -82,20 +82,20 @@
       "reels_skip_rate": 24.8
     },
     {
-      "id": "18110098262258833",
+      "id": "18022086407956224",
       "type": "VIDEO",
-      "postedAt": "2026-11-19T09:27:35+0000",
-      "permalink": "https://www.instagram.com/reel/Df6wb2kD_vM/",
-      "caption": "How many limes balance the watermelon?",
-      "views": 1788,
-      "reach": 1207,
-      "likes": 4,
+      "postedAt": "2026-12-06T18:02:33+0000",
+      "permalink": "https://www.instagram.com/reel/Dgnc4pVOMWg/",
+      "caption": "Which sphere drops first: 1, 2 or 3?",
+      "views": 1759,
+      "reach": 1253,
+      "likes": 6,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 4,
-      "ig_reels_avg_watch_time": 8230,
-      "reels_skip_rate": 33.2
+      "total_interactions": 6,
+      "ig_reels_avg_watch_time": 11112,
+      "reels_skip_rate": 27.6
     },
     {
       "id": "18325205548304650",
@@ -247,15 +247,31 @@
       "postedAt": "2026-12-05T15:06:55+0000",
       "permalink": "https://www.instagram.com/reel/Dgkj_Q2PoEp/",
       "caption": "Which case tracked the paint: 1, 2 or 3?",
-      "views": 1626,
-      "reach": 1185,
+      "views": 1628,
+      "reach": 1186,
       "likes": 4,
       "comments": 2,
       "shares": 0,
       "saved": 0,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 10929,
+      "ig_reels_avg_watch_time": 10937,
       "reels_skip_rate": 30.5
+    },
+    {
+      "id": "18139935191495109",
+      "type": "VIDEO",
+      "postedAt": "2026-12-06T08:44:17+0000",
+      "permalink": "https://www.instagram.com/reel/Dgmc_sRRChd/",
+      "caption": "Which boot tracked slush on the clean floor: 1, 2 or 3?",
+      "views": 1615,
+      "reach": 1212,
+      "likes": 2,
+      "comments": 1,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 11343,
+      "reels_skip_rate": 24.3
     },
     {
       "id": "17914022523657696",
@@ -288,22 +304,6 @@
       "total_interactions": 7,
       "ig_reels_avg_watch_time": 10434,
       "reels_skip_rate": 26.5
-    },
-    {
-      "id": "18139935191495109",
-      "type": "VIDEO",
-      "postedAt": "2026-12-06T08:44:17+0000",
-      "permalink": "https://www.instagram.com/reel/Dgmc_sRRChd/",
-      "caption": "Which boot tracked slush on the clean floor: 1, 2 or 3?",
-      "views": 1506,
-      "reach": 752,
-      "likes": 2,
-      "comments": 1,
-      "shares": 0,
-      "saved": 1,
-      "total_interactions": 4,
-      "ig_reels_avg_watch_time": 10105,
-      "reels_skip_rate": 16.5
     },
     {
       "id": "18039885566892474",
@@ -498,6 +498,22 @@
       "reels_skip_rate": 39.8
     },
     {
+      "id": "17906825250607924",
+      "type": "VIDEO",
+      "postedAt": "2026-12-07T05:10:39+0000",
+      "permalink": "https://www.instagram.com/reel/DgopVbaqWqF/",
+      "caption": "Which glass fills first: 1, 2 or 3?",
+      "views": 740,
+      "reach": 422,
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 5,
+      "ig_reels_avg_watch_time": 10379,
+      "reels_skip_rate": 31.8
+    },
+    {
       "id": "17959943196269328",
       "type": "VIDEO",
       "postedAt": "2026-12-03T05:02:36+0000",
@@ -530,22 +546,6 @@
       "reels_skip_rate": 47.1
     },
     {
-      "id": "18255448546309384",
-      "type": "VIDEO",
-      "postedAt": "2026-11-19T14:40:32+0000",
-      "permalink": "https://www.instagram.com/reel/Df7UQBCD3xH/",
-      "caption": "Shoot what's off",
-      "views": 579,
-      "reach": 412,
-      "likes": 0,
-      "comments": 0,
-      "shares": 1,
-      "saved": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 7243,
-      "reels_skip_rate": 41.7
-    },
-    {
       "id": "18380499157208941",
       "type": "VIDEO",
       "postedAt": "2026-11-21T03:27:50+0000",
@@ -562,6 +562,22 @@
       "reels_skip_rate": 41.3
     },
     {
+      "id": "17947082829381761",
+      "type": "VIDEO",
+      "postedAt": "2026-12-07T08:47:17+0000",
+      "permalink": "https://www.instagram.com/reel/DgpCIkbBDHH/",
+      "caption": "Who drank the last iced matcha: 1, 2 or 3?",
+      "views": 547,
+      "reach": 445,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 9683,
+      "reels_skip_rate": 37.3
+    },
+    {
       "id": "18001067838050930",
       "type": "VIDEO",
       "postedAt": "2026-11-25T18:28:33+0000",
@@ -576,6 +592,22 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 6057,
       "reels_skip_rate": 54
+    },
+    {
+      "id": "17912712477328145",
+      "type": "VIDEO",
+      "postedAt": "2026-12-06T05:05:54+0000",
+      "permalink": "https://www.instagram.com/reel/DgmEBKNBLZo/",
+      "caption": "Who cranked the studio thermostat to 29°C: 1, 2 or 3?",
+      "views": 278,
+      "reach": 225,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 8148,
+      "reels_skip_rate": 38.7
     },
     {
       "id": "17960017302270561",
@@ -610,38 +642,6 @@
       "reels_skip_rate": 61.6
     },
     {
-      "id": "17912712477328145",
-      "type": "VIDEO",
-      "postedAt": "2026-12-06T05:05:54+0000",
-      "permalink": "https://www.instagram.com/reel/DgmEBKNBLZo/",
-      "caption": "Who cranked the studio thermostat to 29°C: 1, 2 or 3?",
-      "views": 218,
-      "reach": 176,
-      "likes": 0,
-      "comments": 1,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 7480,
-      "reels_skip_rate": 38.5
-    },
-    {
-      "id": "18111343388462940",
-      "type": "VIDEO",
-      "postedAt": "2026-11-19T12:34:44+0000",
-      "permalink": "https://www.instagram.com/reel/Df7F253AnLb/",
-      "caption": "What comes next?",
-      "views": 217,
-      "reach": 168,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saved": 1,
-      "total_interactions": 2,
-      "ig_reels_avg_watch_time": 5785,
-      "reels_skip_rate": 56.4
-    },
-    {
       "id": "18005218194008750",
       "type": "VIDEO",
       "postedAt": "2026-11-27T18:32:33+0000",
@@ -654,24 +654,8 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 19322,
+      "ig_reels_avg_watch_time": 19211,
       "reels_skip_rate": 49.1
-    },
-    {
-      "id": "18172680031464695",
-      "type": "VIDEO",
-      "postedAt": "2026-11-19T06:31:18+0000",
-      "permalink": "https://www.instagram.com/reel/Df6cQrMnIEN/",
-      "caption": "Remember the order",
-      "views": 193,
-      "reach": 163,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4647,
-      "reels_skip_rate": 57.1
     },
     {
       "id": "18473949307186395",
@@ -722,6 +706,22 @@
       "reels_skip_rate": 42.2
     },
     {
+      "id": "18000856311020732",
+      "type": "VIDEO",
+      "postedAt": "2026-12-05T17:56:23+0000",
+      "permalink": "https://www.instagram.com/reel/Dgk3YYovaWt/",
+      "caption": "Which friend is worst: 1, 2 or 3?",
+      "views": 140,
+      "reach": 120,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 6172,
+      "reels_skip_rate": 58.5
+    },
+    {
       "id": "18106099130457233",
       "type": "VIDEO",
       "postedAt": "2026-11-26T12:27:58+0000",
@@ -770,22 +770,6 @@
       "reels_skip_rate": 58.3
     },
     {
-      "id": "18000856311020732",
-      "type": "VIDEO",
-      "postedAt": "2026-12-05T17:56:23+0000",
-      "permalink": "https://www.instagram.com/reel/Dgk3YYovaWt/",
-      "caption": "Which friend is worst: 1, 2 or 3?",
-      "views": 133,
-      "reach": 114,
-      "likes": 2,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 2,
-      "ig_reels_avg_watch_time": 6285,
-      "reels_skip_rate": 58
-    },
-    {
       "id": "18055890683817127",
       "type": "VIDEO",
       "postedAt": "2026-12-03T13:39:14+0000",
@@ -800,6 +784,22 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3856,
       "reels_skip_rate": 56
+    },
+    {
+      "id": "18131965882892307",
+      "type": "VIDEO",
+      "postedAt": "2026-12-06T13:51:14+0000",
+      "permalink": "https://www.instagram.com/reel/DgnAIGuow_4/",
+      "caption": "Who broke the no-spend pact: 1, 2 or 3?",
+      "views": 116,
+      "reach": 103,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 4709,
+      "reels_skip_rate": 64.8
     }
   ]
 }
