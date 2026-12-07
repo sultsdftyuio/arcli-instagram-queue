@@ -1886,10 +1886,19 @@
       "file": "omc-auto-20261208-jam-trail.mp4",
       "caption": "Which shoe tracked out the berry jam: 1, 2 or 3?\nDon't fall for the splash on top — check the soles and widths first.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #gamenight #boardgame",
       "publishAt": "2026-12-07T23:48:04.633Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-07T23:49:10.466Z",
+      "mediaId": "18140518828710360",
+      "permalink": "https://www.instagram.com/reel/DgqpVZcPJU1/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DgqpZ_bxEYa"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
