@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T11:01:50.487Z",
+  "fetchedAt": "2026-12-08T12:51:59.911Z",
   "posts": [
     {
       "id": "18171391642467584",
@@ -23,15 +23,15 @@
       "postedAt": "2026-11-28T12:35:11+0000",
       "permalink": "https://www.instagram.com/reel/DgSREUJyJtI/",
       "caption": "Which candle was lit first: 1, 2 or 3?",
-      "views": 2174,
-      "reach": 1497,
+      "views": 2177,
+      "reach": 1499,
       "likes": 15,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 17,
-      "ig_reels_avg_watch_time": 13565,
-      "reels_skip_rate": 27.1
+      "ig_reels_avg_watch_time": 13549,
+      "reels_skip_rate": 27.2
     },
     {
       "id": "17901449001457768",
@@ -39,14 +39,14 @@
       "postedAt": "2026-11-26T14:33:32+0000",
       "permalink": "https://www.instagram.com/reel/DgNVBIvgKH7/",
       "caption": "Who used the mic last: Tess, Darla or Gus?",
-      "views": 2033,
-      "reach": 1198,
+      "views": 2037,
+      "reach": 1200,
       "likes": 13,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 14,
-      "ig_reels_avg_watch_time": 11802,
+      "ig_reels_avg_watch_time": 11809,
       "reels_skip_rate": 28.9
     },
     {
@@ -87,15 +87,15 @@
       "postedAt": "2026-12-06T18:02:33+0000",
       "permalink": "https://www.instagram.com/reel/Dgnc4pVOMWg/",
       "caption": "Which sphere drops first: 1, 2 or 3?",
-      "views": 1759,
-      "reach": 1253,
+      "views": 1761,
+      "reach": 1258,
       "likes": 6,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 11112,
-      "reels_skip_rate": 27.6
+      "ig_reels_avg_watch_time": 11094,
+      "reels_skip_rate": 27.5
     },
     {
       "id": "18325205548304650",
@@ -242,6 +242,22 @@
       "reels_skip_rate": 30.5
     },
     {
+      "id": "17906825250607924",
+      "type": "VIDEO",
+      "postedAt": "2026-12-07T05:10:39+0000",
+      "permalink": "https://www.instagram.com/reel/DgopVbaqWqF/",
+      "caption": "Which glass fills first: 1, 2 or 3?",
+      "views": 1636,
+      "reach": 1088,
+      "likes": 8,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 8,
+      "ig_reels_avg_watch_time": 11281,
+      "reels_skip_rate": 36
+    },
+    {
       "id": "18102246542103634",
       "type": "VIDEO",
       "postedAt": "2026-12-05T15:06:55+0000",
@@ -263,15 +279,15 @@
       "postedAt": "2026-12-06T08:44:17+0000",
       "permalink": "https://www.instagram.com/reel/Dgmc_sRRChd/",
       "caption": "Which boot tracked slush on the clean floor: 1, 2 or 3?",
-      "views": 1615,
-      "reach": 1212,
+      "views": 1616,
+      "reach": 1214,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 4,
-      "ig_reels_avg_watch_time": 11343,
-      "reels_skip_rate": 24.3
+      "ig_reels_avg_watch_time": 11335,
+      "reels_skip_rate": 24.4
     },
     {
       "id": "17914022523657696",
@@ -279,15 +295,15 @@
       "postedAt": "2026-11-26T08:02:37+0000",
       "permalink": "https://www.instagram.com/reel/DgMoRl9hczC/",
       "caption": "Who sat on the cushion: Lily, Sir Reginald or Greta?",
-      "views": 1550,
-      "reach": 1045,
+      "views": 1551,
+      "reach": 1046,
       "likes": 19,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 21,
-      "ig_reels_avg_watch_time": 9087,
-      "reels_skip_rate": 32.3
+      "ig_reels_avg_watch_time": 9080,
+      "reels_skip_rate": 32.4
     },
     {
       "id": "17907355047606162",
@@ -320,22 +336,6 @@
       "total_interactions": 8,
       "ig_reels_avg_watch_time": 10408,
       "reels_skip_rate": 31.8
-    },
-    {
-      "id": "17908174752355267",
-      "type": "VIDEO",
-      "postedAt": "2026-11-20T03:32:25+0000",
-      "permalink": "https://www.instagram.com/reel/Df8sk0dFJBf/",
-      "caption": "Which soufflé rises highest?",
-      "views": 1452,
-      "reach": 1124,
-      "likes": 6,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 6,
-      "ig_reels_avg_watch_time": 10825,
-      "reels_skip_rate": 39
     },
     {
       "id": "17952354450345849",
@@ -424,7 +424,7 @@
       "permalink": "https://www.instagram.com/reel/Dgj34tqihWi/",
       "caption": "Which glass fills first: 1, 2 or 3?",
       "views": 1357,
-      "reach": 1150,
+      "reach": 1151,
       "likes": 2,
       "comments": 0,
       "shares": 0,
@@ -498,20 +498,20 @@
       "reels_skip_rate": 39.8
     },
     {
-      "id": "17906825250607924",
+      "id": "17947082829381761",
       "type": "VIDEO",
-      "postedAt": "2026-12-07T05:10:39+0000",
-      "permalink": "https://www.instagram.com/reel/DgopVbaqWqF/",
-      "caption": "Which glass fills first: 1, 2 or 3?",
-      "views": 740,
-      "reach": 422,
-      "likes": 5,
-      "comments": 0,
+      "postedAt": "2026-12-07T08:47:17+0000",
+      "permalink": "https://www.instagram.com/reel/DgpCIkbBDHH/",
+      "caption": "Who drank the last iced matcha: 1, 2 or 3?",
+      "views": 761,
+      "reach": 635,
+      "likes": 2,
+      "comments": 1,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 5,
-      "ig_reels_avg_watch_time": 10379,
-      "reels_skip_rate": 31.8
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 9073,
+      "reels_skip_rate": 38.8
     },
     {
       "id": "17959943196269328",
@@ -560,22 +560,6 @@
       "total_interactions": 5,
       "ig_reels_avg_watch_time": 7551,
       "reels_skip_rate": 41.3
-    },
-    {
-      "id": "17947082829381761",
-      "type": "VIDEO",
-      "postedAt": "2026-12-07T08:47:17+0000",
-      "permalink": "https://www.instagram.com/reel/DgpCIkbBDHH/",
-      "caption": "Who drank the last iced matcha: 1, 2 or 3?",
-      "views": 547,
-      "reach": 445,
-      "likes": 2,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 2,
-      "ig_reels_avg_watch_time": 9683,
-      "reels_skip_rate": 37.3
     },
     {
       "id": "18001067838050930",
@@ -674,20 +658,20 @@
       "reels_skip_rate": 60.1
     },
     {
-      "id": "17955054309324210",
+      "id": "18140518828710360",
       "type": "VIDEO",
-      "postedAt": "2026-11-19T18:29:04+0000",
-      "permalink": "https://www.instagram.com/reel/Df7uaDgExVU/",
-      "caption": "Follow the gold record",
-      "views": 161,
-      "reach": 124,
-      "likes": 0,
+      "postedAt": "2026-12-07T23:49:05+0000",
+      "permalink": "https://www.instagram.com/reel/DgqpVZcPJU1/",
+      "caption": "Which shoe tracked out the berry jam: 1, 2 or 3?",
+      "views": 154,
+      "reach": 137,
+      "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 6278,
-      "reels_skip_rate": 47.9
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 4863,
+      "reels_skip_rate": 51.5
     },
     {
       "id": "18249986692313152",
@@ -770,6 +754,22 @@
       "reels_skip_rate": 58.3
     },
     {
+      "id": "18112444105958598",
+      "type": "VIDEO",
+      "postedAt": "2026-12-08T00:01:54+0000",
+      "permalink": "https://www.instagram.com/reel/DgqqzNQt2Xn/",
+      "caption": "Who stole the midnight slice: 1, 2 or 3?",
+      "views": 131,
+      "reach": 113,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 6437,
+      "reels_skip_rate": 45.5
+    },
+    {
       "id": "18055890683817127",
       "type": "VIDEO",
       "postedAt": "2026-12-03T13:39:14+0000",
@@ -791,14 +791,14 @@
       "postedAt": "2026-12-06T13:51:14+0000",
       "permalink": "https://www.instagram.com/reel/DgnAIGuow_4/",
       "caption": "Who broke the no-spend pact: 1, 2 or 3?",
-      "views": 116,
-      "reach": 103,
-      "likes": 1,
+      "views": 121,
+      "reach": 107,
+      "likes": 2,
       "comments": 0,
       "shares": 0,
-      "saved": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 4709,
+      "saved": 1,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 4907,
       "reels_skip_rate": 64.8
     }
   ]
