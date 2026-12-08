@@ -1906,10 +1906,19 @@
       "file": "omc-case001-rewind-lie.mp4",
       "caption": "Who stole the midnight slice: 1, 2 or 3?\nTwo ghosts went upstairs — watch the wet umbrella drips to settle it.\nCase 001 is free, plays in your browser with 2-4 friends. Link in bio.\n#mystery #gamenight #coopgame #puzzle #whodunit",
       "publishAt": "2026-12-08T00:00:46.431Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-08T00:02:00.717Z",
+      "mediaId": "18112444105958598",
+      "permalink": "https://www.instagram.com/reel/DgqqzNQt2Xn/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/Dgqq4Ewz8ld"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
