@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T16:34:13.005Z",
+  "fetchedAt": "2026-12-13T15:36:25.229Z",
   "posts": [
     {
       "id": "18171391642467584",
@@ -39,14 +39,14 @@
       "postedAt": "2026-11-26T14:33:32+0000",
       "permalink": "https://www.instagram.com/reel/DgNVBIvgKH7/",
       "caption": "Who used the mic last: Tess, Darla or Gus?",
-      "views": 2037,
-      "reach": 1200,
+      "views": 2041,
+      "reach": 1202,
       "likes": 13,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 14,
-      "ig_reels_avg_watch_time": 11809,
+      "ig_reels_avg_watch_time": 11812,
       "reels_skip_rate": 28.9
     },
     {
@@ -503,7 +503,7 @@
       "postedAt": "2026-12-07T08:47:17+0000",
       "permalink": "https://www.instagram.com/reel/DgpCIkbBDHH/",
       "caption": "Who drank the last iced matcha: 1, 2 or 3?",
-      "views": 762,
+      "views": 763,
       "reach": 636,
       "likes": 2,
       "comments": 1,
@@ -663,15 +663,15 @@
       "postedAt": "2026-12-07T23:49:05+0000",
       "permalink": "https://www.instagram.com/reel/DgqpVZcPJU1/",
       "caption": "Which shoe tracked out the berry jam: 1, 2 or 3?",
-      "views": 160,
-      "reach": 141,
+      "views": 161,
+      "reach": 142,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 4815,
-      "reels_skip_rate": 51.4
+      "ig_reels_avg_watch_time": 4786,
+      "reels_skip_rate": 51.8
     },
     {
       "id": "18249986692313152",
@@ -679,15 +679,15 @@
       "postedAt": "2026-11-30T12:32:05+0000",
       "permalink": "https://www.instagram.com/reel/DgXaSutBs7d/",
       "caption": "Who cranked it to 29°C: A, B or C?",
-      "views": 147,
-      "reach": 127,
+      "views": 149,
+      "reach": 128,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 6577,
-      "reels_skip_rate": 42.2
+      "ig_reels_avg_watch_time": 6542,
+      "reels_skip_rate": 42.6
     },
     {
       "id": "18106099130457233",
@@ -738,6 +738,22 @@
       "reels_skip_rate": 52.6
     },
     {
+      "id": "18112444105958598",
+      "type": "VIDEO",
+      "postedAt": "2026-12-08T00:01:54+0000",
+      "permalink": "https://www.instagram.com/reel/DgqqzNQt2Xn/",
+      "caption": "Who stole the midnight slice: 1, 2 or 3?",
+      "views": 136,
+      "reach": 117,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 6448,
+      "reels_skip_rate": 46.1
+    },
+    {
       "id": "18120578702028869",
       "type": "VIDEO",
       "postedAt": "2026-12-02T19:42:17+0000",
@@ -752,22 +768,6 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 5201,
       "reels_skip_rate": 58.3
-    },
-    {
-      "id": "18112444105958598",
-      "type": "VIDEO",
-      "postedAt": "2026-12-08T00:01:54+0000",
-      "permalink": "https://www.instagram.com/reel/DgqqzNQt2Xn/",
-      "caption": "Who stole the midnight slice: 1, 2 or 3?",
-      "views": 134,
-      "reach": 116,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 6485,
-      "reels_skip_rate": 45.6
     },
     {
       "id": "18055890683817127",
