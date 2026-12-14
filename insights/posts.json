@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T15:36:25.229Z",
+  "fetchedAt": "2026-12-14T16:54:54.338Z",
   "posts": [
     {
       "id": "18171391642467584",
@@ -87,14 +87,14 @@
       "postedAt": "2026-12-06T18:02:33+0000",
       "permalink": "https://www.instagram.com/reel/Dgnc4pVOMWg/",
       "caption": "Which sphere drops first: 1, 2 or 3?",
-      "views": 1762,
-      "reach": 1260,
+      "views": 1763,
+      "reach": 1262,
       "likes": 6,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 11086,
+      "ig_reels_avg_watch_time": 11077,
       "reels_skip_rate": 27.6
     },
     {
@@ -247,14 +247,14 @@
       "postedAt": "2026-12-07T05:10:39+0000",
       "permalink": "https://www.instagram.com/reel/DgopVbaqWqF/",
       "caption": "Which glass fills first: 1, 2 or 3?",
-      "views": 1636,
-      "reach": 1088,
+      "views": 1638,
+      "reach": 1090,
       "likes": 8,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 8,
-      "ig_reels_avg_watch_time": 11281,
+      "ig_reels_avg_watch_time": 11271,
       "reels_skip_rate": 36
     },
     {
@@ -510,8 +510,8 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 9076,
-      "reels_skip_rate": 38.7
+      "ig_reels_avg_watch_time": 9063,
+      "reels_skip_rate": 38.8
     },
     {
       "id": "17959943196269328",
@@ -583,15 +583,15 @@
       "postedAt": "2026-12-06T05:05:54+0000",
       "permalink": "https://www.instagram.com/reel/DgmEBKNBLZo/",
       "caption": "Who cranked the studio thermostat to 29°C: 1, 2 or 3?",
-      "views": 278,
-      "reach": 225,
+      "views": 279,
+      "reach": 226,
       "likes": 0,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 8148,
-      "reels_skip_rate": 38.7
+      "ig_reels_avg_watch_time": 8115,
+      "reels_skip_rate": 38.9
     },
     {
       "id": "17960017302270561",
@@ -711,15 +711,15 @@
       "postedAt": "2026-12-05T17:56:23+0000",
       "permalink": "https://www.instagram.com/reel/Dgk3YYovaWt/",
       "caption": "Which friend is worst: 1, 2 or 3?",
-      "views": 140,
-      "reach": 120,
+      "views": 141,
+      "reach": 121,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 6172,
-      "reels_skip_rate": 58.5
+      "ig_reels_avg_watch_time": 6130,
+      "reels_skip_rate": 58.8
     },
     {
       "id": "18139368640680142",
@@ -791,15 +791,15 @@
       "postedAt": "2026-12-06T13:51:14+0000",
       "permalink": "https://www.instagram.com/reel/DgnAIGuow_4/",
       "caption": "Who broke the no-spend pact: 1, 2 or 3?",
-      "views": 121,
-      "reach": 107,
+      "views": 122,
+      "reach": 108,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 4907,
-      "reels_skip_rate": 64.8
+      "ig_reels_avg_watch_time": 4868,
+      "reels_skip_rate": 65.1
     }
   ]
 }
