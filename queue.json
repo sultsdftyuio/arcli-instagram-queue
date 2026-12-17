@@ -1946,10 +1946,19 @@
       "file": "omc-auto-20261217-collector-counter-swap.mp4",
       "caption": "What got swapped in the dark: 1, 2 or 3?\nThe clue is on screen. Rewatch before you answer.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #brainteaser #gamenight #spottheodd",
       "publishAt": "2026-12-17T05:02:04.202Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-17T05:03:00.317Z",
+      "mediaId": "18186065416429328",
+      "permalink": "https://www.instagram.com/reel/DhCYa80O1tv/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DhCYegdOx6K"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
