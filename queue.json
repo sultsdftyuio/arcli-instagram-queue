@@ -1966,10 +1966,19 @@
       "file": "omc-auto-20261217-pneumatic-capsule-race.mp4",
       "caption": "Which capsule lands first: 1, 2 or 3?\nWatch the pressure valve at 9s before you guess.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #satisfying #physics #gamenight",
       "publishAt": "2026-12-17T08:32:19.136Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-17T08:33:42.068Z",
+      "mediaId": "18021788303990416",
+      "permalink": "https://www.instagram.com/reel/DhCwg3jvA9S/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DhCwl2nzjCW"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
