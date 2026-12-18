@@ -2086,10 +2086,19 @@
       "file": "omc-auto-20261218-donut-bite-bandit.mp4",
       "caption": "Who bit the lab donut and put it back?\nThe clue is on screen. Rewatch before you answer.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #boardgame #gamenight #puzzle #coop",
       "publishAt": "2026-12-18T17:53:10.342Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-18T17:55:22.862Z",
+      "mediaId": "18140244781669302",
+      "permalink": "https://www.instagram.com/reel/DhGVmQSlV9g/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DhGVqhXh-8h"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
