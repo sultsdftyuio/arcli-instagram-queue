@@ -2026,10 +2026,19 @@
       "file": "omc-auto-20261218-group-chat-lies.mp4",
       "caption": "Which friend is the biggest liar: 1, 2 or 3?\nRewatch the evidence before you comment your pick.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #boardgame #groupchat #relatable #gamenight",
       "publishAt": "2026-12-18T05:02:53.965Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-18T05:04:34.888Z",
+      "mediaId": "17913312168329941",
+      "permalink": "https://www.instagram.com/reel/DhE9X8fu3lH/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DhE9c91socI"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
