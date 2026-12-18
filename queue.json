@@ -2046,10 +2046,19 @@
       "file": "omc-auto-20261218-chef-pass-flicker-swap.mp4",
       "caption": "Which dessert got swapped: 1, 2 or 3?\nWatch the counter closely before the flicker. Rewatch to be sure.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #gamenight #foodie #boardgame",
       "publishAt": "2026-12-18T08:35:23.722Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-18T08:36:24.292Z",
+      "mediaId": "17947038738392127",
+      "permalink": "https://www.instagram.com/reel/DhFVoyXszRI/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DhFVsW6hfx_"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
