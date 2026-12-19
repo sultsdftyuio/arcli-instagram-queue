@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T07:47:57.214Z",
+  "fetchedAt": "2026-12-19T07:30:01.124Z",
   "posts": [
     {
       "id": "18113494625640150",
@@ -18,36 +18,36 @@
       "reels_skip_rate": 27.3
     },
     {
+      "id": "17996235488861023",
+      "type": "VIDEO",
+      "postedAt": "2026-12-19T04:58:50+0000",
+      "permalink": "https://www.instagram.com/reel/DhHhizGJZ8S/",
+      "caption": "Who tracked jam down the hall: 1, 2 or 3?",
+      "views": 2093,
+      "reach": 1339,
+      "likes": 8,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 8,
+      "ig_reels_avg_watch_time": 15235,
+      "reels_skip_rate": 27.6
+    },
+    {
       "id": "17901449001457768",
       "type": "VIDEO",
       "postedAt": "2026-11-26T14:33:32+0000",
       "permalink": "https://www.instagram.com/reel/DgNVBIvgKH7/",
       "caption": "Who used the mic last: Tess, Darla or Gus?",
-      "views": 2049,
-      "reach": 1204,
-      "likes": 13,
+      "views": 2050,
+      "reach": 1205,
+      "likes": 14,
       "comments": 1,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 14,
-      "ig_reels_avg_watch_time": 11844,
-      "reels_skip_rate": 28.9
-    },
-    {
-      "id": "17981849714922710",
-      "type": "VIDEO",
-      "postedAt": "2026-11-21T12:28:44+0000",
-      "permalink": "https://www.instagram.com/reel/DgAOxQTGxNz/",
-      "caption": "Which lift wins? 1, 2 or 3?",
-      "views": 1983,
-      "reach": 1259,
-      "likes": 3,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 3,
-      "ig_reels_avg_watch_time": 12339,
-      "reels_skip_rate": 35.9
+      "total_interactions": 15,
+      "ig_reels_avg_watch_time": 11837,
+      "reels_skip_rate": 28.8
     },
     {
       "id": "17893660032687167",
@@ -94,7 +94,7 @@
       "shares": 1,
       "saved": 2,
       "total_interactions": 15,
-      "ig_reels_avg_watch_time": 10878,
+      "ig_reels_avg_watch_time": 10874,
       "reels_skip_rate": 33.4
     },
     {
@@ -110,7 +110,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 7841,
+      "ig_reels_avg_watch_time": 7836,
       "reels_skip_rate": 31
     },
     {
@@ -130,36 +130,20 @@
       "reels_skip_rate": 29.2
     },
     {
-      "id": "18108636878577966",
-      "type": "VIDEO",
-      "postedAt": "2026-11-21T18:32:39+0000",
-      "permalink": "https://www.instagram.com/reel/DgA4aJVpZCb/",
-      "caption": "Whose bag is the fourth one?",
-      "views": 1675,
-      "reach": 1148,
-      "likes": 5,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 5,
-      "ig_reels_avg_watch_time": 8915,
-      "reels_skip_rate": 42.7
-    },
-    {
       "id": "18122700469952952",
       "type": "VIDEO",
       "postedAt": "2026-11-28T14:37:29+0000",
       "permalink": "https://www.instagram.com/reel/DgSfDsgSt-p/",
       "caption": "Send this to the friend whose phone never stops.",
-      "views": 1674,
-      "reach": 1180,
-      "likes": 10,
+      "views": 1679,
+      "reach": 1182,
+      "likes": 11,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 11,
-      "ig_reels_avg_watch_time": 10178,
-      "reels_skip_rate": 32.5
+      "total_interactions": 12,
+      "ig_reels_avg_watch_time": 10171,
+      "reels_skip_rate": 32.4
     },
     {
       "id": "17984389125139421",
@@ -167,15 +151,15 @@
       "postedAt": "2026-11-26T06:37:47+0000",
       "permalink": "https://www.instagram.com/reel/DgMekZ6tjuO/",
       "caption": "Who blinks first?",
-      "views": 1673,
-      "reach": 1077,
-      "likes": 9,
+      "views": 1674,
+      "reach": 1078,
+      "likes": 10,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 10,
-      "ig_reels_avg_watch_time": 8806,
-      "reels_skip_rate": 36.4
+      "total_interactions": 11,
+      "ig_reels_avg_watch_time": 8798,
+      "reels_skip_rate": 36.5
     },
     {
       "id": "18099876860444988",
@@ -183,14 +167,14 @@
       "postedAt": "2026-11-25T14:27:58+0000",
       "permalink": "https://www.instagram.com/reel/DgKvlXMI35C/",
       "caption": "Will the paper plane reach Ozzy?",
-      "views": 1654,
+      "views": 1655,
       "reach": 1083,
-      "likes": 11,
+      "likes": 12,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 11,
-      "ig_reels_avg_watch_time": 8314,
+      "total_interactions": 12,
+      "ig_reels_avg_watch_time": 8304,
       "reels_skip_rate": 38.5
     },
     {
@@ -231,15 +215,15 @@
       "postedAt": "2026-12-17T05:02:54+0000",
       "permalink": "https://www.instagram.com/reel/DhCYa80O1tv/",
       "caption": "What got swapped in the dark: 1, 2 or 3?",
-      "views": 1625,
-      "reach": 1229,
+      "views": 1626,
+      "reach": 1231,
       "likes": 24,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 25,
-      "ig_reels_avg_watch_time": 11649,
-      "reels_skip_rate": 41.6
+      "ig_reels_avg_watch_time": 11631,
+      "reels_skip_rate": 41.7
     },
     {
       "id": "18139935191495109",
@@ -263,14 +247,14 @@
       "postedAt": "2026-12-17T08:33:35+0000",
       "permalink": "https://www.instagram.com/reel/DhCwg3jvA9S/",
       "caption": "Which capsule lands first: 1, 2 or 3?",
-      "views": 1612,
-      "reach": 1174,
+      "views": 1613,
+      "reach": 1176,
       "likes": 8,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 8,
-      "ig_reels_avg_watch_time": 10240,
+      "ig_reels_avg_watch_time": 10223,
       "reels_skip_rate": 31.8
     },
     {
@@ -279,15 +263,15 @@
       "postedAt": "2026-11-26T08:02:37+0000",
       "permalink": "https://www.instagram.com/reel/DgMoRl9hczC/",
       "caption": "Who sat on the cushion: Lily, Sir Reginald or Greta?",
-      "views": 1551,
-      "reach": 1046,
-      "likes": 19,
+      "views": 1552,
+      "reach": 1047,
+      "likes": 20,
       "comments": 1,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 21,
-      "ig_reels_avg_watch_time": 9080,
-      "reels_skip_rate": 32.4
+      "total_interactions": 22,
+      "ig_reels_avg_watch_time": 9068,
+      "reels_skip_rate": 32.3
     },
     {
       "id": "17907355047606162",
@@ -302,7 +286,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 10429,
+      "ig_reels_avg_watch_time": 10420,
       "reels_skip_rate": 26.6
     },
     {
@@ -334,24 +318,40 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 6997,
+      "ig_reels_avg_watch_time": 6991,
       "reels_skip_rate": 42
     },
     {
-      "id": "18055780703819056",
+      "id": "17947038738392127",
       "type": "VIDEO",
-      "postedAt": "2026-11-22T03:30:38+0000",
-      "permalink": "https://www.instagram.com/reel/DgB1-VbE5jf/",
-      "caption": "Guess the dish before the timer rings",
-      "views": 1437,
-      "reach": 1108,
-      "likes": 9,
+      "postedAt": "2026-12-18T08:36:16+0000",
+      "permalink": "https://www.instagram.com/reel/DhFVoyXszRI/",
+      "caption": "Which dessert got swapped: 1, 2 or 3?",
+      "views": 1444,
+      "reach": 1181,
+      "likes": 6,
       "comments": 0,
-      "shares": 1,
+      "shares": 0,
       "saved": 0,
-      "total_interactions": 10,
-      "ig_reels_avg_watch_time": 6478,
-      "reels_skip_rate": 38.4
+      "total_interactions": 6,
+      "ig_reels_avg_watch_time": 9535,
+      "reels_skip_rate": 48.5
+    },
+    {
+      "id": "18004958553107212",
+      "type": "VIDEO",
+      "postedAt": "2026-12-18T13:40:10+0000",
+      "permalink": "https://www.instagram.com/reel/DhF4abGgcPX/",
+      "caption": "Which sphere wins: 1, 2 or 3?",
+      "views": 1430,
+      "reach": 1003,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 10061,
+      "reels_skip_rate": 30.5
     },
     {
       "id": "17969388186232802",
@@ -398,7 +398,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 9562,
+      "ig_reels_avg_watch_time": 9559,
       "reels_skip_rate": 33.5
     },
     {
@@ -430,7 +430,7 @@
       "shares": 0,
       "saved": 2,
       "total_interactions": 11,
-      "ig_reels_avg_watch_time": 6250,
+      "ig_reels_avg_watch_time": 6243,
       "reels_skip_rate": 43.4
     },
     {
@@ -462,7 +462,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 9659,
+      "ig_reels_avg_watch_time": 9645,
       "reels_skip_rate": 39.8
     },
     {
@@ -482,22 +482,6 @@
       "reels_skip_rate": 51.3
     },
     {
-      "id": "18122976826963860",
-      "type": "VIDEO",
-      "postedAt": "2026-11-21T14:26:01+0000",
-      "permalink": "https://www.instagram.com/reel/DgAcLgWEaJA/",
-      "caption": "One of these owls is real. Can you find it?",
-      "views": 684,
-      "reach": 494,
-      "likes": 3,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 3,
-      "ig_reels_avg_watch_time": 6856,
-      "reels_skip_rate": 47.1
-    },
-    {
       "id": "18001067838050930",
       "type": "VIDEO",
       "postedAt": "2026-11-25T18:28:33+0000",
@@ -510,7 +494,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 6057,
+      "ig_reels_avg_watch_time": 6048,
       "reels_skip_rate": 54
     },
     {
@@ -574,7 +558,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 19211,
+      "ig_reels_avg_watch_time": 19115,
       "reels_skip_rate": 49.1
     },
     {
@@ -583,15 +567,15 @@
       "postedAt": "2026-12-17T13:52:24+0000",
       "permalink": "https://www.instagram.com/reel/DhDVAifAdbc/",
       "caption": "Who cranked the AC to 16°C: 1, 2 or 3?",
-      "views": 190,
-      "reach": 152,
-      "likes": 1,
+      "views": 195,
+      "reach": 158,
+      "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 6734,
-      "reels_skip_rate": 46.4
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 6553,
+      "reels_skip_rate": 46.8
     },
     {
       "id": "18473949307186395",
@@ -622,7 +606,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 4823,
+      "ig_reels_avg_watch_time": 4800,
       "reels_skip_rate": 52.1
     },
     {
@@ -631,15 +615,31 @@
       "postedAt": "2026-12-17T17:55:05+0000",
       "permalink": "https://www.instagram.com/reel/DhDwxWvMNT4/",
       "caption": "Who gouged the floor: 1, 2 or 3?",
-      "views": 149,
-      "reach": 135,
-      "likes": 0,
+      "views": 157,
+      "reach": 141,
+      "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4446,
-      "reels_skip_rate": 54.9
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 4406,
+      "reels_skip_rate": 55.4
+    },
+    {
+      "id": "18140244781669302",
+      "type": "VIDEO",
+      "postedAt": "2026-12-18T17:55:16+0000",
+      "permalink": "https://www.instagram.com/reel/DhGVmQSlV9g/",
+      "caption": "Who bit the lab donut and put it back?",
+      "views": 153,
+      "reach": 122,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 7471,
+      "reels_skip_rate": 38.2
     },
     {
       "id": "18249986692313152",
@@ -670,7 +670,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 6089,
+      "ig_reels_avg_watch_time": 6046,
       "reels_skip_rate": 59.5
     },
     {
@@ -702,7 +702,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 6478,
+      "ig_reels_avg_watch_time": 6437,
       "reels_skip_rate": 46.6
     },
     {
@@ -766,8 +766,24 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 3986,
+      "ig_reels_avg_watch_time": 3998,
       "reels_skip_rate": 65.3
+    },
+    {
+      "id": "17913312168329941",
+      "type": "VIDEO",
+      "postedAt": "2026-12-18T05:04:27+0000",
+      "permalink": "https://www.instagram.com/reel/DhE9X8fu3lH/",
+      "caption": "Which friend is the biggest liar: 1, 2 or 3?",
+      "views": 131,
+      "reach": 115,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 4471,
+      "reels_skip_rate": 57.4
     },
     {
       "id": "18131965882892307",
@@ -784,22 +800,6 @@
       "total_interactions": 4,
       "ig_reels_avg_watch_time": 4843,
       "reels_skip_rate": 65.8
-    },
-    {
-      "id": "17913312168329941",
-      "type": "VIDEO",
-      "postedAt": "2026-12-18T05:04:27+0000",
-      "permalink": "https://www.instagram.com/reel/DhE9X8fu3lH/",
-      "caption": "Which friend is the biggest liar: 1, 2 or 3?",
-      "views": 125,
-      "reach": 109,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saved": 1,
-      "total_interactions": 2,
-      "ig_reels_avg_watch_time": 4644,
-      "reels_skip_rate": 56.9
     }
   ]
 }
