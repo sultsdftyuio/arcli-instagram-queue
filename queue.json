@@ -2126,10 +2126,19 @@
       "file": "omc-auto-20261219-door-excuse.mp4",
       "caption": "Whose keys are still on the table: 1, 2 or 3?\nThe clue is right on screen. Rewatch before you answer.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #gamenight #whodunit",
       "publishAt": "2026-12-19T10:46:25.202Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-19T10:47:37.462Z",
+      "mediaId": "18083409917431516",
+      "permalink": "https://www.instagram.com/reel/DhIJdEjh-lB/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DhIJgVnM2Cw"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
