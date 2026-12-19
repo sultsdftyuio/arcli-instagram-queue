@@ -2106,10 +2106,19 @@
       "file": "omc-auto-20261219-jam-trail-sole-match.mp4",
       "caption": "Who tracked jam down the hall: 1, 2 or 3?\nLook past the red splash and check every heel.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #gamenight #boardgame",
       "publishAt": "2026-12-19T04:57:00.248Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "posted",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-19T04:58:57.105Z",
+      "mediaId": "17996235488861023",
+      "permalink": "https://www.instagram.com/reel/DhHhizGJZ8S/",
+      "crossUrl": {
+        "threads": "https://www.threads.com/@onemoreclue1/post/DhHhmsXz3KI"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
