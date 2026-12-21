@@ -2188,7 +2188,7 @@
       "publishAt": "2026-12-21T01:22:51.998Z",
       "status": "posted",
       "cross": {
-        "threads": "pending",
+        "threads": "skipped",
         "tiktok": "drafted"
       },
       "postedAt": "2026-12-21T01:24:50.929Z",
@@ -2209,10 +2209,16 @@
       "file": "omc-auto-20261220-04-stolen-umbrella.mp4",
       "caption": "Who took the umbrella: 1, 2 or 3?\nSomeone claims they never stepped outside — the drips say otherwise.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #whodunit #gamenight",
       "publishAt": "2026-12-21T01:53:51.998Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "skipped",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-21T04:55:04.896Z",
+      "mediaId": "18071100107799313",
+      "permalink": "https://www.instagram.com/reel/DhMqrBbBrJN/",
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     },
     {
@@ -2220,10 +2226,19 @@
       "file": "omc-auto-20261220-05-midnight-fridge.mp4",
       "caption": "Who raided the leftovers at 2 AM: 1, 2 or 3?\nPause the 2 AM rewind and check who left the red sauce trail.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #roommates #puzzle #gamenight",
       "publishAt": "2026-12-21T04:53:09.051Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
+        "threads": "skipped",
         "tiktok": "pending"
+      },
+      "postedAt": "2026-12-21T04:55:32.928Z",
+      "mediaId": "18080882930592208",
+      "permalink": "https://www.instagram.com/reel/DhMqv9aRoD0/",
+      "crossTries": {
+        "tiktok": 1
+      },
+      "crossError": {
+        "tiktok": "fetch failed"
       }
     }
   ]
