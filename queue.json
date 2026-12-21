@@ -2292,7 +2292,7 @@
       "mediaId": "18143587465732504",
       "permalink": "https://www.instagram.com/reel/DhOCVg_hCI0/",
       "crossTries": {
-        "tiktok": 1
+        "tiktok": 2
       },
       "crossError": {
         "tiktok": "POST /v2/post/publish/inbox/video/init/: spam_risk_too_many_pending_share"
