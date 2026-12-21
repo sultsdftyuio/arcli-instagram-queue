@@ -2249,10 +2249,16 @@
       "file": "omc-auto-20261220-06-cracked-glasses.mp4",
       "caption": "Who sat on my glasses: 1, 2 or 3?\nLook closely at the dented velvet cushion — one tiny clue gives it away.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #riddle #gamenight",
       "publishAt": "2026-12-21T08:27:27.873Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "skipped",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-21T08:29:01.869Z",
+      "mediaId": "18136720159759899",
+      "permalink": "https://www.instagram.com/reel/DhNDKT6h2aa/",
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
