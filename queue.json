@@ -2186,10 +2186,22 @@
       "file": "omc-auto-20261220-03-last-pizza-slice.mp4",
       "caption": "Who ate the last slice of pizza: 1, 2 or 3?\nDon't trust their alibis — check the chili-oil smudge in the rewind.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #pizza #gamenight",
       "publishAt": "2026-12-21T01:22:51.998Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
         "threads": "pending",
-        "tiktok": "pending"
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-21T01:24:50.929Z",
+      "mediaId": "18141108286660651",
+      "permalink": "https://www.instagram.com/reel/DhMSnb1u0gj/",
+      "crossTries": {
+        "threads": 1
+      },
+      "crossError": {
+        "threads": "POST /v1.0/29669942125943296/threads: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     },
     {
