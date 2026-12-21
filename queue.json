@@ -2229,7 +2229,7 @@
       "status": "posted",
       "cross": {
         "threads": "skipped",
-        "tiktok": "pending"
+        "tiktok": "drafted"
       },
       "postedAt": "2026-12-21T04:55:32.928Z",
       "mediaId": "18080882930592208",
@@ -2239,6 +2239,9 @@
       },
       "crossError": {
         "tiktok": "fetch failed"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
