@@ -2306,10 +2306,19 @@
       "file": "omc-auto-20261220-09-birthday-cake-cut.mp4",
       "caption": "Who sliced the birthday cake before the party: 1, 2 or 3?\nOne of them is hiding a plate under a cloche. Rewatch to spot it.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #birthday #gamenight",
       "publishAt": "2026-12-22T04:52:33.423Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
+        "threads": "skipped",
         "tiktok": "pending"
+      },
+      "postedAt": "2026-12-22T04:53:59.612Z",
+      "mediaId": "17918400939577289",
+      "permalink": "https://www.instagram.com/reel/DhPPWikCady/",
+      "crossTries": {
+        "tiktok": 1
+      },
+      "crossError": {
+        "tiktok": "POST /v2/post/publish/inbox/video/init/: spam_risk_too_many_pending_share"
       }
     }
   ]
