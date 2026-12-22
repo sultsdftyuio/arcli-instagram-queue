@@ -2309,7 +2309,7 @@
       "status": "posted",
       "cross": {
         "threads": "skipped",
-        "tiktok": "pending"
+        "tiktok": "drafted"
       },
       "postedAt": "2026-12-22T04:53:59.612Z",
       "mediaId": "17918400939577289",
@@ -2319,6 +2319,9 @@
       },
       "crossError": {
         "tiktok": "POST /v2/post/publish/inbox/video/init/: spam_risk_too_many_pending_share"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     },
     {
@@ -2326,10 +2329,16 @@
       "file": "omc-auto-20261220-10-late-watch-lie.mp4",
       "caption": "'I left 20 minutes ago!' — who is still sitting at home: 1, 2 or 3?\nCheck the teal watch strap and the steaming mug.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #groupchat #puzzle #gamenight",
       "publishAt": "2026-12-22T08:27:46.302Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "skipped",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-22T08:29:27.064Z",
+      "mediaId": "18227526511350182",
+      "permalink": "https://www.instagram.com/reel/DhPoAZChdf5/",
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
