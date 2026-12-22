@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T08:27:34.020Z",
+  "fetchedAt": "2026-12-22T08:31:21.047Z",
   "posts": [
     {
       "id": "17996235488861023",
@@ -7,14 +7,14 @@
       "postedAt": "2026-12-19T04:58:50+0000",
       "permalink": "https://www.instagram.com/reel/DhHhizGJZ8S/",
       "caption": "Who tracked jam down the hall: 1, 2 or 3?",
-      "views": 2198,
-      "reach": 1418,
+      "views": 2201,
+      "reach": 1420,
       "likes": 9,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 9,
-      "ig_reels_avg_watch_time": 15306,
+      "ig_reels_avg_watch_time": 15287,
       "reels_skip_rate": 27.9
     },
     {
@@ -32,22 +32,6 @@
       "total_interactions": 18,
       "ig_reels_avg_watch_time": 13541,
       "reels_skip_rate": 27.3
-    },
-    {
-      "id": "17901449001457768",
-      "type": "VIDEO",
-      "postedAt": "2026-11-26T14:33:32+0000",
-      "permalink": "https://www.instagram.com/reel/DgNVBIvgKH7/",
-      "caption": "Who used the mic last: Tess, Darla or Gus?",
-      "views": 2050,
-      "reach": 1205,
-      "likes": 14,
-      "comments": 1,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 15,
-      "ig_reels_avg_watch_time": 11837,
-      "reels_skip_rate": 28.8
     },
     {
       "id": "17893660032687167",
@@ -242,6 +226,22 @@
       "reels_skip_rate": 32
     },
     {
+      "id": "18071100107799313",
+      "type": "VIDEO",
+      "postedAt": "2026-12-21T04:55:00+0000",
+      "permalink": "https://www.instagram.com/reel/DhMqrBbBrJN/",
+      "caption": "Who took the umbrella: 1, 2 or 3?",
+      "views": 1466,
+      "reach": 1031,
+      "likes": 12,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 13,
+      "ig_reels_avg_watch_time": 11045,
+      "reels_skip_rate": 32.7
+    },
+    {
       "id": "17947038738392127",
       "type": "VIDEO",
       "postedAt": "2026-12-18T08:36:16+0000",
@@ -290,22 +290,6 @@
       "reels_skip_rate": 40.2
     },
     {
-      "id": "18071100107799313",
-      "type": "VIDEO",
-      "postedAt": "2026-12-21T04:55:00+0000",
-      "permalink": "https://www.instagram.com/reel/DhMqrBbBrJN/",
-      "caption": "Who took the umbrella: 1, 2 or 3?",
-      "views": 1373,
-      "reach": 817,
-      "likes": 11,
-      "comments": 1,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 12,
-      "ig_reels_avg_watch_time": 10584,
-      "reels_skip_rate": 26.7
-    },
-    {
       "id": "18183265894436685",
       "type": "VIDEO",
       "postedAt": "2026-12-05T08:41:31+0000",
@@ -336,38 +320,6 @@
       "total_interactions": 4,
       "ig_reels_avg_watch_time": 9556,
       "reels_skip_rate": 33.6
-    },
-    {
-      "id": "18105373829546144",
-      "type": "VIDEO",
-      "postedAt": "2026-11-27T03:34:36+0000",
-      "permalink": "https://www.instagram.com/reel/DgOuZ0KIKva/",
-      "caption": "Send this to the coworker who leaves it to soak.",
-      "views": 1274,
-      "reach": 1044,
-      "likes": 4,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 4,
-      "ig_reels_avg_watch_time": 7414,
-      "reels_skip_rate": 35
-    },
-    {
-      "id": "18115933343145748",
-      "type": "VIDEO",
-      "postedAt": "2026-11-26T10:58:11+0000",
-      "permalink": "https://www.instagram.com/reel/DgM8XkuMw-O/",
-      "caption": "Which copper pot is the fake one: 1, 2 or 3?",
-      "views": 954,
-      "reach": 773,
-      "likes": 9,
-      "comments": 1,
-      "shares": 0,
-      "saved": 2,
-      "total_interactions": 12,
-      "ig_reels_avg_watch_time": 6238,
-      "reels_skip_rate": 43.4
     },
     {
       "id": "17947082829381761",
@@ -434,6 +386,38 @@
       "reels_skip_rate": 43
     },
     {
+      "id": "18136720159759899",
+      "type": "VIDEO",
+      "postedAt": "2026-12-21T08:28:56+0000",
+      "permalink": "https://www.instagram.com/reel/DhNDKT6h2aa/",
+      "caption": "Who sat on my glasses: 1, 2 or 3?",
+      "views": 604,
+      "reach": 479,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 8666,
+      "reels_skip_rate": 36.4
+    },
+    {
+      "id": "17918400939577289",
+      "type": "VIDEO",
+      "postedAt": "2026-12-22T04:53:54+0000",
+      "permalink": "https://www.instagram.com/reel/DhPPWikCady/",
+      "caption": "Who sliced the birthday cake before the party: 1, 2 or 3?",
+      "views": 490,
+      "reach": 346,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 10322,
+      "reels_skip_rate": 32.1
+    },
+    {
       "id": "17912712477328145",
       "type": "VIDEO",
       "postedAt": "2026-12-06T05:05:54+0000",
@@ -487,15 +471,15 @@
       "postedAt": "2026-12-21T01:24:45+0000",
       "permalink": "https://www.instagram.com/reel/DhMSnb1u0gj/",
       "caption": "Who ate the last slice of pizza: 1, 2 or 3?",
-      "views": 217,
-      "reach": 172,
+      "views": 227,
+      "reach": 179,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 7511,
-      "reels_skip_rate": 42.5
+      "ig_reels_avg_watch_time": 7509,
+      "reels_skip_rate": 43.1
     },
     {
       "id": "18005218194008750",
@@ -535,31 +519,15 @@
       "postedAt": "2026-12-20T08:28:34+0000",
       "permalink": "https://www.instagram.com/reel/DhKeVdYPwFw/",
       "caption": "The second the dinner bill hits the table... everyone suddenly has an emergency.",
-      "views": 189,
-      "reach": 151,
+      "views": 190,
+      "reach": 152,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 7297,
-      "reels_skip_rate": 50.3
-    },
-    {
-      "id": "18473949307186395",
-      "type": "VIDEO",
-      "postedAt": "2026-11-26T09:30:48+0000",
-      "permalink": "https://www.instagram.com/reel/DgMyXikxQuX/",
-      "caption": "Which two can't both be true: 1, 2 or 3?",
-      "views": 189,
-      "reach": 156,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4402,
-      "reels_skip_rate": 60.1
+      "ig_reels_avg_watch_time": 7281,
+      "reels_skip_rate": 50
     },
     {
       "id": "18140244781669302",
@@ -578,6 +546,22 @@
       "reels_skip_rate": 39.9
     },
     {
+      "id": "18080882930592208",
+      "type": "VIDEO",
+      "postedAt": "2026-12-21T04:55:27+0000",
+      "permalink": "https://www.instagram.com/reel/DhMqv9aRoD0/",
+      "caption": "Who raided the leftovers at 2 AM: 1, 2 or 3?",
+      "views": 169,
+      "reach": 143,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 5496,
+      "reels_skip_rate": 54.2
+    },
+    {
       "id": "18140518828710360",
       "type": "VIDEO",
       "postedAt": "2026-12-07T23:49:05+0000",
@@ -592,22 +576,6 @@
       "total_interactions": 2,
       "ig_reels_avg_watch_time": 4780,
       "reels_skip_rate": 52.4
-    },
-    {
-      "id": "18080882930592208",
-      "type": "VIDEO",
-      "postedAt": "2026-12-21T04:55:27+0000",
-      "permalink": "https://www.instagram.com/reel/DhMqv9aRoD0/",
-      "caption": "Who raided the leftovers at 2 AM: 1, 2 or 3?",
-      "views": 162,
-      "reach": 136,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 5461,
-      "reels_skip_rate": 55.9
     },
     {
       "id": "17918263527287369",
@@ -674,20 +642,20 @@
       "reels_skip_rate": 44.3
     },
     {
-      "id": "18106099130457233",
+      "id": "18143587465732504",
       "type": "VIDEO",
-      "postedAt": "2026-11-26T12:27:58+0000",
-      "permalink": "https://www.instagram.com/reel/DgNGqYaNjau/",
-      "caption": "Which one are you: SHOOT, SEARCH or ASK? Tag your friends.",
+      "postedAt": "2026-12-21T17:40:58+0000",
+      "permalink": "https://www.instagram.com/reel/DhOCVg_hCI0/",
+      "caption": "Will it overflow... or stop at the exact rim?",
       "views": 145,
-      "reach": 132,
+      "reach": 119,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4305,
-      "reels_skip_rate": 41.5
+      "ig_reels_avg_watch_time": 7496,
+      "reels_skip_rate": 44.5
     },
     {
       "id": "18112444105958598",
@@ -800,6 +768,38 @@
       "total_interactions": 4,
       "ig_reels_avg_watch_time": 4848,
       "reels_skip_rate": 65.2
+    },
+    {
+      "id": "17871591765695307",
+      "type": "VIDEO",
+      "postedAt": "2026-12-21T13:31:59+0000",
+      "permalink": "https://www.instagram.com/reel/DhNl2EgqXpG/",
+      "caption": "'Sorry, I'm so swamped this week!' ...5 minutes later on their story.",
+      "views": 126,
+      "reach": 114,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 4939,
+      "reels_skip_rate": 52.6
+    },
+    {
+      "id": "18227526511350182",
+      "type": "VIDEO",
+      "postedAt": "2026-12-22T08:29:22+0000",
+      "permalink": "https://www.instagram.com/reel/DhPoAZChdf5/",
+      "caption": "'I left 20 minutes ago!' — who is still sitting at home: 1, 2 or 3?",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "reels_skip_rate": 0
     }
   ]
 }
