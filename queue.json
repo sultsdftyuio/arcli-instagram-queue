@@ -2320,6 +2320,17 @@
       "crossError": {
         "tiktok": "POST /v2/post/publish/inbox/video/init/: spam_risk_too_many_pending_share"
       }
+    },
+    {
+      "id": "omc-auto-20261220-10-late-watch-lie",
+      "file": "omc-auto-20261220-10-late-watch-lie.mp4",
+      "caption": "'I left 20 minutes ago!' — who is still sitting at home: 1, 2 or 3?\nCheck the teal watch strap and the steaming mug.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #groupchat #puzzle #gamenight",
+      "publishAt": "2026-12-22T08:27:46.302Z",
+      "status": "approved",
+      "cross": {
+        "threads": "pending",
+        "tiktok": "pending"
+      }
     }
   ]
 }
