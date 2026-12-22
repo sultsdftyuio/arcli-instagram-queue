@@ -2286,7 +2286,7 @@
       "status": "posted",
       "cross": {
         "threads": "skipped",
-        "tiktok": "pending"
+        "tiktok": "drafted"
       },
       "postedAt": "2026-12-21T17:41:03.621Z",
       "mediaId": "18143587465732504",
@@ -2296,6 +2296,9 @@
       },
       "crossError": {
         "tiktok": "POST /v2/post/publish/inbox/video/init/: spam_risk_too_many_pending_share"
+      },
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
