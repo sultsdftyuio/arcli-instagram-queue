@@ -2363,10 +2363,16 @@
       "file": "omc-auto-20261220-12-thermostat-sabotage.mp4",
       "caption": "Who cranked the thermostat to 29°C: 1, 2 or 3?\nEveryone says it wasn't them — check who's sitting right by the red dial.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #roommates #puzzle #gamenight",
       "publishAt": "2026-12-22T18:02:37.231Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "skipped",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-22T18:04:42.465Z",
+      "mediaId": "18140702548669466",
+      "permalink": "https://www.instagram.com/reel/DhQp1ydP42b/",
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
