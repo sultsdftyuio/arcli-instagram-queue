@@ -2397,10 +2397,19 @@
       "file": "omc-auto-20261220-14-coffee-spill-notes.mp4",
       "caption": "Who spilled coffee all over my notes: 1, 2 or 3?\nCheck the lipstick rim on the mug before you guess.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #coffee #gamenight",
       "publishAt": "2026-12-23T08:27:40.254Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
+        "threads": "skipped",
         "tiktok": "pending"
+      },
+      "postedAt": "2026-12-23T08:29:05.998Z",
+      "mediaId": "18118781372614786",
+      "permalink": "https://www.instagram.com/reel/DhSMwWuAVcU/",
+      "crossTries": {
+        "tiktok": 1
+      },
+      "crossError": {
+        "tiktok": "POST /v2/post/publish/inbox/video/init/: spam_risk_too_many_pending_share"
       }
     }
   ]
