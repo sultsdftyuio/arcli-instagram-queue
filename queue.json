@@ -2420,10 +2420,16 @@
       "file": "omc-auto-20261220-15-cake-clearance-fit.mp4",
       "caption": "Will the birthday cake clear the kitchen bar… or smash?\nThat wobble at 7 seconds nearly ended the party. Did you call it?\nFirst case is free, plays in your browser with friends. Link in bio.\n#satisfying #tension #cake #prediction",
       "publishAt": "2026-12-23T13:36:06.439Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "skipped",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-23T13:37:50.690Z",
+      "mediaId": "18112067242976811",
+      "permalink": "https://www.instagram.com/reel/DhSwEUoBKsS/",
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
