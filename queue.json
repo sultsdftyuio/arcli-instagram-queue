@@ -2437,10 +2437,16 @@
       "file": "omc-auto-20261220-16-missing-headphones.mp4",
       "caption": "Who borrowed my headphones without asking: 1, 2 or 3?\nLook inside the open case — they left something behind.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #whodunit #gamenight",
       "publishAt": "2026-12-23T17:41:42.020Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "skipped",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-23T17:43:05.973Z",
+      "mediaId": "18356299027266932",
+      "permalink": "https://www.instagram.com/reel/DhTMLUYhBrX/",
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
