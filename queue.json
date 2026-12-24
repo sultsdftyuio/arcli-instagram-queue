@@ -2471,10 +2471,16 @@
       "file": "omc-auto-20261220-18-mystery-wine-stain.mp4",
       "caption": "Who stained the white tablecloth: 1, 2 or 3?\nTwo of them aren't even drinking red — check the glasses.\nFirst case is free, plays in your browser with friends. Link in bio.\n#mystery #puzzle #dinner #gamenight",
       "publishAt": "2026-12-24T08:27:46.219Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "skipped",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-24T08:29:08.728Z",
+      "mediaId": "18123239432599798",
+      "permalink": "https://www.instagram.com/reel/DhUxkDao1Sr/",
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
