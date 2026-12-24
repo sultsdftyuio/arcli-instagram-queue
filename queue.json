@@ -2488,10 +2488,16 @@
       "file": "omc-auto-20261220-19-alarm-snooze-war.mp4",
       "caption": "6:00 AM… 6:05… 6:10… the entire house is awake EXCEPT the person who set it.\nSend this to your roommate.\nFirst case is free, plays in your browser with friends. Link in bio.\n#relatable #roommates #morning #comedy",
       "publishAt": "2026-12-24T13:30:02.299Z",
-      "status": "approved",
+      "status": "posted",
       "cross": {
-        "threads": "pending",
-        "tiktok": "pending"
+        "threads": "skipped",
+        "tiktok": "drafted"
+      },
+      "postedAt": "2026-12-24T13:31:19.318Z",
+      "mediaId": "17922407586262575",
+      "permalink": "https://www.instagram.com/reel/DhVUJFcJKHz/",
+      "crossNote": {
+        "tiktok": "in your TikTok inbox: open the notification, add the caption and post it"
       }
     }
   ]
