@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T08:22:58.811Z",
+  "fetchedAt": "2026-12-24T08:21:04.726Z",
   "posts": [
     {
       "id": "17996235488861023",
@@ -7,14 +7,14 @@
       "postedAt": "2026-12-19T04:58:50+0000",
       "permalink": "https://www.instagram.com/reel/DhHhizGJZ8S/",
       "caption": "Who tracked jam down the hall: 1, 2 or 3?",
-      "views": 2205,
+      "views": 2208,
       "reach": 1422,
       "likes": 9,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 9,
-      "ig_reels_avg_watch_time": 15295,
+      "ig_reels_avg_watch_time": 15312,
       "reels_skip_rate": 27.8
     },
     {
@@ -162,38 +162,6 @@
       "reels_skip_rate": 31.8
     },
     {
-      "id": "17907355047606162",
-      "type": "VIDEO",
-      "postedAt": "2026-11-28T03:35:58+0000",
-      "permalink": "https://www.instagram.com/reel/DgRTWkruOu7/",
-      "caption": "Is it cake: 2 or 3?",
-      "views": 1521,
-      "reach": 1098,
-      "likes": 8,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 8,
-      "ig_reels_avg_watch_time": 10414,
-      "reels_skip_rate": 26.6
-    },
-    {
-      "id": "18039885566892474",
-      "type": "VIDEO",
-      "postedAt": "2026-11-28T06:34:50+0000",
-      "permalink": "https://www.instagram.com/reel/DgRn10LOtLX/",
-      "caption": "Where did the car keys go?",
-      "views": 1485,
-      "reach": 1086,
-      "likes": 8,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 8,
-      "ig_reels_avg_watch_time": 10382,
-      "reels_skip_rate": 32
-    },
-    {
       "id": "18071100107799313",
       "type": "VIDEO",
       "postedAt": "2026-12-21T04:55:00+0000",
@@ -290,22 +258,6 @@
       "reels_skip_rate": 39.2
     },
     {
-      "id": "18107172110029078",
-      "type": "VIDEO",
-      "postedAt": "2026-11-27T14:34:20+0000",
-      "permalink": "https://www.instagram.com/reel/DgP55pKtRh_/",
-      "caption": "Has a vending machine ever done this to you?",
-      "views": 764,
-      "reach": 553,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 9645,
-      "reels_skip_rate": 39.8
-    },
-    {
       "id": "17959943196269328",
       "type": "VIDEO",
       "postedAt": "2026-12-03T05:02:36+0000",
@@ -336,6 +288,22 @@
       "total_interactions": 2,
       "ig_reels_avg_watch_time": 7792,
       "reels_skip_rate": 43.1
+    },
+    {
+      "id": "18118781372614786",
+      "type": "VIDEO",
+      "postedAt": "2026-12-23T08:28:58+0000",
+      "permalink": "https://www.instagram.com/reel/DhSMwWuAVcU/",
+      "caption": "Who spilled coffee all over my notes: 1, 2 or 3?",
+      "views": 698,
+      "reach": 538,
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 6,
+      "ig_reels_avg_watch_time": 8238,
+      "reels_skip_rate": 40.2
     },
     {
       "id": "17918400939577289",
@@ -423,31 +391,15 @@
       "postedAt": "2026-12-21T01:24:45+0000",
       "permalink": "https://www.instagram.com/reel/DhMSnb1u0gj/",
       "caption": "Who ate the last slice of pizza: 1, 2 or 3?",
-      "views": 227,
-      "reach": 179,
+      "views": 228,
+      "reach": 180,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 7509,
-      "reels_skip_rate": 43.1
-    },
-    {
-      "id": "18005218194008750",
-      "type": "VIDEO",
-      "postedAt": "2026-11-27T18:32:33+0000",
-      "permalink": "https://www.instagram.com/reel/DgQVJGEzkNS/",
-      "caption": "Which block is safe to pull: 2 or 3?",
-      "views": 201,
-      "reach": 168,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 19115,
-      "reels_skip_rate": 49.1
+      "ig_reels_avg_watch_time": 7473,
+      "reels_skip_rate": 43.4
     },
     {
       "id": "17981125329179232",
@@ -503,15 +455,15 @@
       "postedAt": "2026-12-21T04:55:27+0000",
       "permalink": "https://www.instagram.com/reel/DhMqv9aRoD0/",
       "caption": "Who raided the leftovers at 2 AM: 1, 2 or 3?",
-      "views": 169,
-      "reach": 143,
+      "views": 170,
+      "reach": 144,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 5496,
-      "reels_skip_rate": 54.2
+      "ig_reels_avg_watch_time": 5471,
+      "reels_skip_rate": 54.5
     },
     {
       "id": "18140518828710360",
@@ -530,20 +482,36 @@
       "reels_skip_rate": 52.4
     },
     {
+      "id": "18112067242976811",
+      "type": "VIDEO",
+      "postedAt": "2026-12-23T13:37:45+0000",
+      "permalink": "https://www.instagram.com/reel/DhSwEUoBKsS/",
+      "caption": "Will the birthday cake clear the kitchen bar… or smash?",
+      "views": 160,
+      "reach": 132,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 6271,
+      "reels_skip_rate": 49.2
+    },
+    {
       "id": "17918263527287369",
       "type": "VIDEO",
       "postedAt": "2026-12-17T17:55:05+0000",
       "permalink": "https://www.instagram.com/reel/DhDwxWvMNT4/",
       "caption": "Who gouged the floor: 1, 2 or 3?",
-      "views": 158,
-      "reach": 142,
+      "views": 160,
+      "reach": 143,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 4379,
-      "reels_skip_rate": 55.7
+      "ig_reels_avg_watch_time": 4357,
+      "reels_skip_rate": 56
     },
     {
       "id": "18143587465732504",
@@ -583,15 +551,15 @@
       "postedAt": "2026-12-22T08:29:22+0000",
       "permalink": "https://www.instagram.com/reel/DhPoAZChdf5/",
       "caption": "'I left 20 minutes ago!' — who is still sitting at home: 1, 2 or 3?",
-      "views": 147,
-      "reach": 118,
+      "views": 148,
+      "reach": 119,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 7085,
-      "reels_skip_rate": 43.2
+      "ig_reels_avg_watch_time": 7055,
+      "reels_skip_rate": 44.1
     },
     {
       "id": "18000856311020732",
@@ -610,6 +578,22 @@
       "reels_skip_rate": 59.5
     },
     {
+      "id": "18356299027266932",
+      "type": "VIDEO",
+      "postedAt": "2026-12-23T17:42:59+0000",
+      "permalink": "https://www.instagram.com/reel/DhTMLUYhBrX/",
+      "caption": "Who borrowed my headphones without asking: 1, 2 or 3?",
+      "views": 146,
+      "reach": 116,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 8675,
+      "reels_skip_rate": 44.7
+    },
+    {
       "id": "18083409917431516",
       "type": "VIDEO",
       "postedAt": "2026-12-19T10:47:32+0000",
@@ -626,36 +610,52 @@
       "reels_skip_rate": 44.3
     },
     {
-      "id": "18106662047556055",
-      "type": "VIDEO",
-      "postedAt": "2026-12-22T13:32:41+0000",
-      "permalink": "https://www.instagram.com/reel/DhQKtcRIkee/",
-      "caption": "Who unplugged the Wi-Fi mid-game: 1, 2 or 3?",
-      "views": 143,
-      "reach": 115,
-      "likes": 0,
-      "comments": 1,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 5998,
-      "reels_skip_rate": 48.7
-    },
-    {
       "id": "18140702548669466",
       "type": "VIDEO",
       "postedAt": "2026-12-22T18:04:36+0000",
       "permalink": "https://www.instagram.com/reel/DhQp1ydP42b/",
       "caption": "Who cranked the thermostat to 29°C: 1, 2 or 3?",
-      "views": 141,
-      "reach": 120,
+      "views": 144,
+      "reach": 123,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 6373,
-      "reels_skip_rate": 48.7
+      "ig_reels_avg_watch_time": 6247,
+      "reels_skip_rate": 50
+    },
+    {
+      "id": "18106662047556055",
+      "type": "VIDEO",
+      "postedAt": "2026-12-22T13:32:41+0000",
+      "permalink": "https://www.instagram.com/reel/DhQKtcRIkee/",
+      "caption": "Who unplugged the Wi-Fi mid-game: 1, 2 or 3?",
+      "views": 144,
+      "reach": 117,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 5983,
+      "reels_skip_rate": 48.3
+    },
+    {
+      "id": "18113607344567211",
+      "type": "VIDEO",
+      "postedAt": "2026-12-24T04:58:18+0000",
+      "permalink": "https://www.instagram.com/reel/DhUZcQDSG9T/",
+      "caption": "Left on read for 4 days… yet somehow active 1 minute ago.",
+      "views": 141,
+      "reach": 117,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 6532,
+      "reels_skip_rate": 44.5
     },
     {
       "id": "18112444105958598",
@@ -688,6 +688,22 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 5866,
       "reels_skip_rate": 52.6
+    },
+    {
+      "id": "18166361593498305",
+      "type": "VIDEO",
+      "postedAt": "2026-12-23T04:58:09+0000",
+      "permalink": "https://www.instagram.com/reel/DhR0pjuBH8I/",
+      "caption": "'Zero spoilers, I swear!' ...3 seconds into the movie.",
+      "views": 138,
+      "reach": 115,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 6372,
+      "reels_skip_rate": 43.9
     },
     {
       "id": "18101936480446230",
@@ -738,36 +754,36 @@
       "reels_skip_rate": 58.3
     },
     {
-      "id": "18166361593498305",
-      "type": "VIDEO",
-      "postedAt": "2026-12-23T04:58:09+0000",
-      "permalink": "https://www.instagram.com/reel/DhR0pjuBH8I/",
-      "caption": "'Zero spoilers, I swear!' ...3 seconds into the movie.",
-      "views": 134,
-      "reach": 111,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 6500,
-      "reels_skip_rate": 42.7
-    },
-    {
       "id": "17913312168329941",
       "type": "VIDEO",
       "postedAt": "2026-12-18T05:04:27+0000",
       "permalink": "https://www.instagram.com/reel/DhE9X8fu3lH/",
       "caption": "Which friend is the biggest liar: 1, 2 or 3?",
-      "views": 132,
-      "reach": 116,
+      "views": 133,
+      "reach": 117,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 4457,
-      "reels_skip_rate": 57.8
+      "ig_reels_avg_watch_time": 4429,
+      "reels_skip_rate": 58.1
+    },
+    {
+      "id": "17871591765695307",
+      "type": "VIDEO",
+      "postedAt": "2026-12-21T13:31:59+0000",
+      "permalink": "https://www.instagram.com/reel/DhNl2EgqXpG/",
+      "caption": "'Sorry, I'm so swamped this week!' ...5 minutes later on their story.",
+      "views": 128,
+      "reach": 116,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 4890,
+      "reels_skip_rate": 53.4
     },
     {
       "id": "18131965882892307",
@@ -784,22 +800,6 @@
       "total_interactions": 4,
       "ig_reels_avg_watch_time": 4848,
       "reels_skip_rate": 65.2
-    },
-    {
-      "id": "17871591765695307",
-      "type": "VIDEO",
-      "postedAt": "2026-12-21T13:31:59+0000",
-      "permalink": "https://www.instagram.com/reel/DhNl2EgqXpG/",
-      "caption": "'Sorry, I'm so swamped this week!' ...5 minutes later on their story.",
-      "views": 127,
-      "reach": 115,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 1,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 4910,
-      "reels_skip_rate": 53
     }
   ]
 }
