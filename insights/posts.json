@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T08:13:06.602Z",
+  "fetchedAt": "2026-12-27T08:16:24.108Z",
   "posts": [
     {
       "id": "17996235488861023",
@@ -119,14 +119,14 @@
       "postedAt": "2026-12-25T13:41:30+0000",
       "permalink": "https://www.instagram.com/reel/DhX6HOGzTqC/",
       "caption": "Who tracked jam across the hall: 1, 2 or 3?",
-      "views": 1489,
-      "reach": 1042,
+      "views": 1490,
+      "reach": 1043,
       "likes": 7,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 8,
-      "ig_reels_avg_watch_time": 10996,
+      "ig_reels_avg_watch_time": 10971,
       "reels_skip_rate": 31.7
     },
     {
@@ -311,15 +311,15 @@
       "postedAt": "2026-12-25T07:19:22+0000",
       "permalink": "https://www.instagram.com/reel/DhXOXCHhZXX/",
       "caption": "Did you blame the wrong person before the twist?",
-      "views": 367,
-      "reach": 280,
+      "views": 369,
+      "reach": 281,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 17282,
-      "reels_skip_rate": 32.5
+      "ig_reels_avg_watch_time": 17176,
+      "reels_skip_rate": 32.7
     },
     {
       "id": "17912712477328145",
@@ -530,6 +530,22 @@
       "reels_skip_rate": 44.1
     },
     {
+      "id": "18113607344567211",
+      "type": "VIDEO",
+      "postedAt": "2026-12-24T04:58:18+0000",
+      "permalink": "https://www.instagram.com/reel/DhUZcQDSG9T/",
+      "caption": "Left on read for 4 days… yet somehow active 1 minute ago.",
+      "views": 147,
+      "reach": 121,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 6290,
+      "reels_skip_rate": 47.2
+    },
+    {
       "id": "18356299027266932",
       "type": "VIDEO",
       "postedAt": "2026-12-23T17:42:59+0000",
@@ -610,22 +626,6 @@
       "reels_skip_rate": 48.3
     },
     {
-      "id": "18113607344567211",
-      "type": "VIDEO",
-      "postedAt": "2026-12-24T04:58:18+0000",
-      "permalink": "https://www.instagram.com/reel/DhUZcQDSG9T/",
-      "caption": "Left on read for 4 days… yet somehow active 1 minute ago.",
-      "views": 143,
-      "reach": 119,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 6403,
-      "reels_skip_rate": 46.3
-    },
-    {
       "id": "18103619006554034",
       "type": "VIDEO",
       "postedAt": "2026-12-24T17:40:42+0000",
@@ -658,6 +658,22 @@
       "reels_skip_rate": 47.1
     },
     {
+      "id": "18166361593498305",
+      "type": "VIDEO",
+      "postedAt": "2026-12-23T04:58:09+0000",
+      "permalink": "https://www.instagram.com/reel/DhR0pjuBH8I/",
+      "caption": "'Zero spoilers, I swear!' ...3 seconds into the movie.",
+      "views": 139,
+      "reach": 116,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 6320,
+      "reels_skip_rate": 44.3
+    },
+    {
       "id": "18139368640680142",
       "type": "VIDEO",
       "postedAt": "2026-12-02T12:58:05+0000",
@@ -672,22 +688,6 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 5866,
       "reels_skip_rate": 52.6
-    },
-    {
-      "id": "18166361593498305",
-      "type": "VIDEO",
-      "postedAt": "2026-12-23T04:58:09+0000",
-      "permalink": "https://www.instagram.com/reel/DhR0pjuBH8I/",
-      "caption": "'Zero spoilers, I swear!' ...3 seconds into the movie.",
-      "views": 138,
-      "reach": 115,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 6372,
-      "reels_skip_rate": 43.9
     },
     {
       "id": "18101936480446230",
