@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T08:16:24.108Z",
+  "fetchedAt": "2026-12-28T09:24:28.328Z",
   "posts": [
     {
       "id": "17996235488861023",
@@ -119,15 +119,15 @@
       "postedAt": "2026-12-25T13:41:30+0000",
       "permalink": "https://www.instagram.com/reel/DhX6HOGzTqC/",
       "caption": "Who tracked jam across the hall: 1, 2 or 3?",
-      "views": 1490,
-      "reach": 1043,
+      "views": 1493,
+      "reach": 1044,
       "likes": 7,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 8,
-      "ig_reels_avg_watch_time": 10971,
-      "reels_skip_rate": 31.7
+      "ig_reels_avg_watch_time": 10963,
+      "reels_skip_rate": 31.8
     },
     {
       "id": "18071100107799313",
@@ -279,15 +279,15 @@
       "postedAt": "2026-12-22T04:53:54+0000",
       "permalink": "https://www.instagram.com/reel/DhPPWikCady/",
       "caption": "Who sliced the birthday cake before the party: 1, 2 or 3?",
-      "views": 678,
-      "reach": 495,
+      "views": 679,
+      "reach": 496,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 10564,
-      "reels_skip_rate": 33.1
+      "ig_reels_avg_watch_time": 10545,
+      "reels_skip_rate": 33.3
     },
     {
       "id": "18136720159759899",
@@ -295,15 +295,15 @@
       "postedAt": "2026-12-21T08:28:56+0000",
       "permalink": "https://www.instagram.com/reel/DhNDKT6h2aa/",
       "caption": "Who sat on my glasses: 1, 2 or 3?",
-      "views": 605,
-      "reach": 481,
+      "views": 607,
+      "reach": 482,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 8685,
-      "reels_skip_rate": 36.3
+      "ig_reels_avg_watch_time": 8669,
+      "reels_skip_rate": 36.4
     },
     {
       "id": "18138265279758909",
@@ -318,7 +318,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 17176,
+      "ig_reels_avg_watch_time": 17119,
       "reels_skip_rate": 32.7
     },
     {
@@ -392,7 +392,7 @@
       "permalink": "https://www.instagram.com/reel/DhKeVdYPwFw/",
       "caption": "The second the dinner bill hits the table... everyone suddenly has an emergency.",
       "views": 190,
-      "reach": 152,
+      "reach": 153,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -519,15 +519,15 @@
       "postedAt": "2026-12-22T08:29:22+0000",
       "permalink": "https://www.instagram.com/reel/DhPoAZChdf5/",
       "caption": "'I left 20 minutes ago!' — who is still sitting at home: 1, 2 or 3?",
-      "views": 148,
-      "reach": 119,
+      "views": 149,
+      "reach": 120,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 7055,
-      "reels_skip_rate": 44.1
+      "ig_reels_avg_watch_time": 7004,
+      "reels_skip_rate": 44.5
     },
     {
       "id": "18113607344567211",
@@ -631,15 +631,15 @@
       "postedAt": "2026-12-24T17:40:42+0000",
       "permalink": "https://www.instagram.com/reel/DhVwsRYOWI9/",
       "caption": "Who used the secret spare key: 1, 2 or 3?",
-      "views": 141,
-      "reach": 116,
+      "views": 142,
+      "reach": 117,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 6989,
-      "reels_skip_rate": 41.7
+      "ig_reels_avg_watch_time": 6935,
+      "reels_skip_rate": 42.2
     },
     {
       "id": "18112444105958598",
@@ -690,6 +690,22 @@
       "reels_skip_rate": 52.6
     },
     {
+      "id": "17922407586262575",
+      "type": "VIDEO",
+      "postedAt": "2026-12-24T13:31:14+0000",
+      "permalink": "https://www.instagram.com/reel/DhVUJFcJKHz/",
+      "caption": "6:00 AM… 6:05… 6:10… the entire house is awake EXCEPT the person who set it.",
+      "views": 136,
+      "reach": 106,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 6071,
+      "reels_skip_rate": 47.3
+    },
+    {
       "id": "18101936480446230",
       "type": "VIDEO",
       "postedAt": "2026-12-17T02:34:20+0000",
@@ -736,22 +752,6 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 5201,
       "reels_skip_rate": 58.3
-    },
-    {
-      "id": "17922407586262575",
-      "type": "VIDEO",
-      "postedAt": "2026-12-24T13:31:14+0000",
-      "permalink": "https://www.instagram.com/reel/DhVUJFcJKHz/",
-      "caption": "6:00 AM… 6:05… 6:10… the entire house is awake EXCEPT the person who set it.",
-      "views": 135,
-      "reach": 105,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 6117,
-      "reels_skip_rate": 46.8
     },
     {
       "id": "17913312168329941",
