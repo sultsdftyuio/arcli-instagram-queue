@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T09:09:40.866Z",
+  "fetchedAt": "2026-12-30T09:00:23.619Z",
   "posts": [
     {
       "id": "17996235488861023",
@@ -530,6 +530,22 @@
       "reels_skip_rate": 44.5
     },
     {
+      "id": "18083409917431516",
+      "type": "VIDEO",
+      "postedAt": "2026-12-19T10:47:32+0000",
+      "permalink": "https://www.instagram.com/reel/DhIJdEjh-lB/",
+      "caption": "Whose keys are still on the table: 1, 2 or 3?",
+      "views": 148,
+      "reach": 117,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 7133,
+      "reels_skip_rate": 44.8
+    },
+    {
       "id": "18113607344567211",
       "type": "VIDEO",
       "postedAt": "2026-12-24T04:58:18+0000",
@@ -576,22 +592,6 @@
       "total_interactions": 3,
       "ig_reels_avg_watch_time": 6046,
       "reels_skip_rate": 59.5
-    },
-    {
-      "id": "18083409917431516",
-      "type": "VIDEO",
-      "postedAt": "2026-12-19T10:47:32+0000",
-      "permalink": "https://www.instagram.com/reel/DhIJdEjh-lB/",
-      "caption": "Whose keys are still on the table: 1, 2 or 3?",
-      "views": 146,
-      "reach": 117,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 7106,
-      "reels_skip_rate": 44.3
     },
     {
       "id": "18140702548669466",
@@ -642,6 +642,22 @@
       "reels_skip_rate": 42.2
     },
     {
+      "id": "18166361593498305",
+      "type": "VIDEO",
+      "postedAt": "2026-12-23T04:58:09+0000",
+      "permalink": "https://www.instagram.com/reel/DhR0pjuBH8I/",
+      "caption": "'Zero spoilers, I swear!' ...3 seconds into the movie.",
+      "views": 141,
+      "reach": 117,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 6427,
+      "reels_skip_rate": 44
+    },
+    {
       "id": "18112444105958598",
       "type": "VIDEO",
       "postedAt": "2026-12-08T00:01:54+0000",
@@ -656,22 +672,6 @@
       "total_interactions": 1,
       "ig_reels_avg_watch_time": 6394,
       "reels_skip_rate": 47.1
-    },
-    {
-      "id": "18166361593498305",
-      "type": "VIDEO",
-      "postedAt": "2026-12-23T04:58:09+0000",
-      "permalink": "https://www.instagram.com/reel/DhR0pjuBH8I/",
-      "caption": "'Zero spoilers, I swear!' ...3 seconds into the movie.",
-      "views": 139,
-      "reach": 116,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 6320,
-      "reels_skip_rate": 44.3
     },
     {
       "id": "18139368640680142",
