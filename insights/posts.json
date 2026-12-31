@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T09:00:23.619Z",
+  "fetchedAt": "2026-12-31T08:59:09.900Z",
   "posts": [
     {
       "id": "17996235488861023",
@@ -318,7 +318,7 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 17119,
+      "ig_reels_avg_watch_time": 17090,
       "reels_skip_rate": 32.7
     },
     {
@@ -498,6 +498,22 @@
       "reels_skip_rate": 43.5
     },
     {
+      "id": "18227526511350182",
+      "type": "VIDEO",
+      "postedAt": "2026-12-22T08:29:22+0000",
+      "permalink": "https://www.instagram.com/reel/DhPoAZChdf5/",
+      "caption": "'I left 20 minutes ago!' — who is still sitting at home: 1, 2 or 3?",
+      "views": 152,
+      "reach": 121,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 7189,
+      "reels_skip_rate": 45
+    },
+    {
       "id": "18143587465732504",
       "type": "VIDEO",
       "postedAt": "2026-12-21T17:40:58+0000",
@@ -512,22 +528,6 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 7548,
       "reels_skip_rate": 44.4
-    },
-    {
-      "id": "18227526511350182",
-      "type": "VIDEO",
-      "postedAt": "2026-12-22T08:29:22+0000",
-      "permalink": "https://www.instagram.com/reel/DhPoAZChdf5/",
-      "caption": "'I left 20 minutes ago!' — who is still sitting at home: 1, 2 or 3?",
-      "views": 149,
-      "reach": 120,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 7004,
-      "reels_skip_rate": 44.5
     },
     {
       "id": "18083409917431516",
